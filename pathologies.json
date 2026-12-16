@@ -1,852 +1,856 @@
-[
-  {
-    "nom": "Cystite aiguë",
-    "categorie": "Urinaire",
-    "generalites": "Diagnostic : **bandelette urinaire** (leucocytes et nitrites).\nUne BU négative élimine le diagnostic avec une probabilité > 95 %.\nECBU : non indiqué pour un premier épisode de cystite simple ; indiqué en cas d'échec clinique, de rechute précoce, de cystite à risque de complications ou de prostatite.\nCystite à risque de complications : homme, femme enceinte, immunodépression sévère, insuffisance rénale chronique sévère (DFG < 30 ml/min), > 75 ans ou > 65 ans avec 3 critères de fragilité, geste favorisant, anomalie urologique. Le diabète n'est plus considéré comme facteur de risque.\nColonisation urinaire (bactériurie asymptomatique) : pas de traitement, sauf femme enceinte ou avant intervention sur les voies urinaires.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 16-17, 21 et 22 du PDF",
-    "situations": [
-      {
-        "titre": "Cystite aiguë simple (femme)",
-        "premiereIntention": "1. Fosfomycine-trométamol (MONURIL) : 3 g en dose unique\n2. Pivmécillinam (SELEXID) : 400 mg (2 cp) x 2/jour",
-        "alternative": "",
-        "duree": "Dose unique (fosfomycine) ou 5 jours (pivmécillinam)",
-        "remarques": "Pas d'antibiothérapie de 3e intention : faire un ECBU en cas de double échec ou de contre-indication à ces 2 antibiotiques."
-      },
-      {
-        "titre": "Cystite aiguë à risque de complications",
-        "premiereIntention": "Préférer un traitement différé, adapté à l'antibiogramme.\nSinon, en probabiliste :\n- Nitrofurantoïne (FURADANTINE) : 100 mg x 3/jour (si DFG > 40 ml/min)\n- ou fosfomycine-trométamol (MONURIL) : 3 doses espacées de 48 h (hors AMM)",
-        "alternative": "",
-        "duree": "7 jours (nitrofurantoïne)",
-        "remarques": "Céfixime et fluoroquinolones ne sont plus recommandés en probabiliste (impact écologique, résistances fréquentes).\nToujours adapter à l'antibiogramme dans un second temps.\nTraitement adapté à l'antibiogramme, par ordre de préférence : 1. amoxicilline 7 j ; 2. pivmécillinam 7 j ; 3. nitrofurantoïne 7 j ; 4. fosfomycine-trométamol 3 doses espacées de 48 h.\nÉviter Augmentin, céfixime, fluoroquinolones et Bactrim."
-      },
-      {
-        "titre": "Cystite gravidique (femme enceinte)",
-        "premiereIntention": "ECBU systématique, puis traitement probabiliste :\n1er choix : fosfomycine-trométamol en dose unique\n2e choix : pivmécillinam",
-        "alternative": "Adaptation à l'antibiogramme. Si une fluoroquinolone doit être utilisée, préférer la ciprofloxacine.",
-        "duree": "7 jours (sauf fosfomycine : dose unique)",
-        "remarques": "Colonisation urinaire gravidique (ECBU monomicrobien ≥ 10⁵ UFC/ml, dépistage mensuel dès le 4e mois) : traitement systématique. 1er choix amoxicilline, 2e pivmécillinam, 3e fosfomycine-trométamol dose unique, 4e selon l'impact écologique : nitrofurantoïne / Bactrim (contre-indiqué au 1er trimestre) / Augmentin / céfixime.\nECBU de contrôle 8 à 10 jours après l'arrêt du traitement."
-      }
-    ]
-  },
-  {
-    "nom": "Pyélonéphrite aiguë",
-    "categorie": "Urinaire",
-    "generalites": "Bilan : ECBU, NFS, CRP, créatininémie, glycémie, 2 hémocultures, βHCG.\nÉchographie rénale dans les 24 h si forme hyperalgique. Uroscanner si évolution défavorable à 72 h, rechute dans le mois ou signes de gravité.\nPyonéphrose (obstacle) : drainage des urines en urgence.\nHospitalisation si : signes de gravité, forme hyperalgique, vomissements, incertitude diagnostique, doute sur l'observance, grossesse, immunodépression, geste urologique < 1 mois, antibiothérapie à prescription hospitalière.\nECBU de contrôle sous traitement uniquement si évolution défavorable.\nGrossesse : hospitalisation et C3G parentérale empirique. Si fluoroquinolone, préférer la ciprofloxacine. Éviter le Bactrim.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 18-19, 21 et 23 du PDF",
-    "situations": [
-      {
-        "titre": "Pyélonéphrite simple, sans risque de complication",
-        "premiereIntention": "Fluoroquinolone : lévofloxacine 500 mg/jour",
-        "alternative": "Si prise de fluoroquinolone dans les 6 derniers mois : C3G parentérale, ceftriaxone 1 g IV ou IM, puis retour à domicile.",
-        "duree": "7 jours si fluoroquinolone ou C3G IV ; sinon 10 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Pyélonéphrite à risque de complications",
-        "premiereIntention": "C3G parentérale : céfotaxime (CLAFORAN) 1 g x 3/24 h IV",
-        "alternative": "",
-        "duree": "10 jours",
-        "remarques": "Adaptation à l'antibiogramme (spectre étroit) : amoxicilline / Augmentin / céfixime / fluoroquinolone / Bactrim."
-      },
-      {
-        "titre": "Pyélonéphrite avec signes de gravité (qSOFA ≥ 2)",
-        "premiereIntention": "C3G parentérale + aminoside :\ncéfotaxime 1 g x 3/24 h + amikacine 20 mg/kg/24 h",
-        "alternative": "Si antécédent de BLSE (colonisation, infection urinaire) dans les 6 derniers mois : Tazocilline ou méropénème + amikacine.",
-        "duree": "10 jours si évolution rapidement favorable, sinon 14 jours",
-        "remarques": "Si choc septique : critères plus larges pour couvrir les BLSE (C2G, C3G ou fluoroquinolone dans les 6 derniers mois, voyage en zone d'endémie BLSE, hébergement en long séjour)."
-      }
-    ]
-  },
-  {
-    "nom": "Érysipèle et dermohypodermites",
-    "categorie": "Peau et tissus mous",
-    "generalites": "Érysipèle : placard inflammatoire érythémateux, œdémateux, douloureux et chaud, sans nécrose (streptocoque A). Traitement médical.\nDermohypodermite nécrosante / fasciite nécrosante : zones de nécrose (taches cyaniques, froides, hypoesthésiques) + sepsis sévère. Appel immédiat du chirurgien et du réanimateur, antibiothérapie large dans l'heure.\nÀ faire : évaluer la gravité et le terrain, 2 hémocultures avant antibiothérapie, dosage des CPK, arrêt immédiat des AINS, délimiter les lésions au feutre, rechercher la porte d'entrée, vaccination antitétanique si besoin, anticoagulation préventive si alitement.\nHospitalisation si : sujet âgé ou isolé, comorbidité, sepsis sévère, lésions étendues ou rapidement extensives, suspicion de nécrose, élévation des CPK, évolution défavorable à 72 h.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 33-35 du PDF",
-    "situations": [
-      {
-        "titre": "Érysipèle (dermohypodermite aiguë typique)",
-        "premiereIntention": "Amoxicilline (CLAMOXYL) IV :\n- 1 g x 3/jour si < 70 kg\n- 2 g x 3 à 4/jour si > 70 kg\nÉventuellement per os si forme peu sévère",
-        "alternative": "Clindamycine (DALACINE) : 600 mg x 3/jour si < 70 kg, x 4/jour si > 70 kg",
-        "duree": "10 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Dermohypodermite : formes atypiques ou terrain particulier",
-        "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 3 à 6 g IV/jour\n+/- gentamicine 5 mg/kg/jour pendant 48 h si sepsis sévère",
-        "alternative": "Clindamycine : 600 mg x 3/jour si < 70 kg, x 4/jour si > 70 kg\n+/- gentamicine 5 mg/kg/jour pendant 48 h si sepsis sévère",
-        "duree": "10 jours",
-        "remarques": "Germes : staphylocoque, streptocoque, anaérobies."
-      },
-      {
-        "titre": "Dermohypodermite avec nécrose (URGENCE MÉDICO-CHIRURGICALE)",
-        "premiereIntention": "Pipéracilline-tazobactam (TAZOCILLINE) : 4 g x 3 à 4/jour\n+ amikacine (AMIKLIN) 20 mg/kg/jour pendant 48 h\n+ chirurgie",
-        "alternative": "Clindamycine : 600 mg x 4/jour\n+ ciprofloxacine (CIFLOX) : 400 mg x 3/jour\n+ amikacine 20 mg/kg/jour pendant 48 h si sepsis sévère",
-        "duree": "15 jours",
-        "remarques": "Forme nosocomiale : couvrir le SARM +/- le pyocyanique."
-      }
-    ]
-  },
-  {
-    "nom": "Pneumonie aiguë communautaire (PAC) de l'adulte",
-    "categorie": "Pulmonaire",
-    "generalites": "Antibiothérapie dès que le diagnostic est posé (dans les 4 heures).\nAppel du réanimateur si signes de gravité, pneumonie bilatérale ou hypoxémie avec PaO2 < 60 mmHg.\nBilan : NFS, CRP, créatinine, 2 hémocultures, gaz du sang selon la tolérance, radiographie thoracique face et profil. Antigènes urinaires (pneumocoque et légionelle) si signes de gravité, légionelle si forte suspicion.\nCritères de gravité : altération de la conscience ; détresse respiratoire (FR > 30/min, tirage) ; PAS < 90 mmHg ou FC > 120/min ; température > 40 °C ou < 35 °C ; inhalation sur obstacle ; cancer sous-jacent.\nHospitalisation si : critères de gravité, ou âge < 65 ans avec 2 facteurs de risque de mortalité, ou âge > 65 ans avec 1 facteur.\nDurée habituelle : 7 jours. 10 jours pour neutropéniques, pyocyanique, germes atypiques documentés, SARM.",
-    "image": "PAC.png",
-    "imagePosition": "bas",
-    "source": "Guide COMAI V9 (nov. 2018), p. 13-15 du PDF",
-    "situations": [
-      {
-        "titre": "Âge < 65 ans, sans comorbidité",
-        "premiereIntention": "Amoxicilline (CLAMOXYL) : 1 g x 3/jour per os\nSi suspicion de germe atypique : spiramycine (ROVAMYCINE) 3 M UI x 3/jour per os",
-        "alternative": "Allergie vraie : lévofloxacine (TAVANIC) 500 mg x 2/jour per os",
-        "duree": "7 jours",
-        "remarques": "Échec à 48 h : switch (amoxicilline vers spiramycine, ou inversement) ou association des 2."
-      },
-      {
-        "titre": "Âge > 65 ans et/ou comorbidités",
-        "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 1 g x 3/jour",
-        "alternative": "Allergie vraie : lévofloxacine (TAVANIC) 500 mg x 2/jour per os",
-        "duree": "7 jours",
-        "remarques": "Hospitalisation selon les critères ci-dessus."
-      },
-      {
-        "titre": "PAC avec critères de gravité",
-        "premiereIntention": "Céfotaxime (CLAFORAN) : 1 g x 3/24 h IV\n+ spiramycine (ROVAMYCINE) : 1,5 M UI x 3/24 h IV",
-        "alternative": "Allergie vraie : lévofloxacine (TAVANIC) 500 mg x 2/jour",
-        "duree": "7 jours",
-        "remarques": "Échec à 48 h : avis spécialisé pour prélèvements respiratoires."
-      },
-      {
-        "titre": "Pneumopathie d'inhalation",
-        "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 1 g x 3/jour IV ou per os\nou céfotaxime (CLAFORAN) : 1 g x 3 IV\n+ métronidazole (FLAGYL) : 500 mg x 3/24 h IV ou per os",
-        "alternative": "Allergie vraie : lévofloxacine (TAVANIC) 500 mg x 2/jour per os\n+/- métronidazole 500 mg x 3/24 h IV ou per os",
-        "duree": "7 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Légionellose confirmée",
-        "premiereIntention": "Forme non sévère : spiramycine (ROVAMYCINE) 1,5 M UI x 3 IV\nForme sévère : lévofloxacine (TAVANIC) 500 mg x 2/jour + spiramycine 1,5 M UI x 3 IV, ou rifampicine (RIFADINE) 600 mg x 2/jour si contre-indication",
-        "alternative": "",
-        "duree": "10 jours (forme non sévère) ; 21 jours (forme sévère)",
-        "remarques": ""
-      },
-      {
-        "titre": "Pneumopathie nosocomiale",
-        "premiereIntention": "Avis senior en urgence (réanimateur / infectiologue).",
-        "alternative": "",
-        "duree": "",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Infection du liquide d'ascite",
-    "categorie": "Digestif",
-    "generalites": "Définition : ≥ 250 PNN/mm³ dans le liquide d'ascite, avec ou sans germe à l'examen direct.\nPonction stérile. Envoyer 5 ml en tube sec (cytobactériologie), ensemencer un flacon d'hémoculture aérobie (10 ml), et 5 ml en tube sec en biochimie (protides).\nUrgence thérapeutique, hospitalisation.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 26 et 32 du PDF",
-    "situations": [
-      {
-        "titre": "Traitement de l'infection du liquide d'ascite",
-        "premiereIntention": "Céfotaxime (CLAFORAN) : 1 g x 3/24 h IV\nRelais par AUGMENTIN 1 g x 3/24 h per os si bonne évolution à 48 h",
-        "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/jour per os (ou IV si intolérance digestive)",
-        "duree": "5 jours",
-        "remarques": "AMINOSIDES CONTRE-INDIQUÉS EN CAS DE CIRRHOSE.\nPerfusion d'albumine 20 % : 2 flacons/jour pendant 3 jours.\nEfficacité : amélioration clinique et baisse d'au moins 50 % des PNN dans le liquide d'ascite. Ponction à 48 h non systématique (uniquement si évolution défavorable)."
-      }
-    ]
-  },
-  {
-    "nom": "Infection urinaire masculine",
-    "categorie": "Urinaire",
-    "generalites": "Formes hétérogènes, de la « cystite-like » au choc septique. Fièvre inconstante. Toucher rectal douloureux. Une bandelette négative n'élimine pas le diagnostic.\nBilan : ECBU systématique avant traitement, NFS, CRP, créatininémie, glycémie, 2 hémocultures.\nÉchographie vésico-prostatique sus-pubienne si suspicion de rétention d'urines. Rétention aiguë : drainage des urines (KT sus-pubien).\nHospitalisation : mêmes critères que la pyélonéphrite, et rétention aiguë d'urines.\nPrendre en compte les facteurs de risque de BLSE comme dans la pyélonéphrite.\nPas d'ECBU de contrôle.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 20 et 23 du PDF",
-    "situations": [
-      {
-        "titre": "Infection pauci-symptomatique",
-        "premiereIntention": "Différer le traitement et l'adapter à l'antibiogramme.",
-        "alternative": "",
-        "duree": "14 jours (fluoroquinolone, Bactrim ou bêtalactamine parentérale) ; 21 jours sinon",
-        "remarques": ""
-      },
-      {
-        "titre": "Avec fièvre ou mauvaise tolérance des signes urinaires",
-        "premiereIntention": "Idem pyélonéphrite à risque de complications sans signe de gravité : C3G parentérale (céfotaxime 1 g x 3/24 h IV).",
-        "alternative": "",
-        "duree": "14 jours (fluoroquinolone, Bactrim ou bêtalactamine parentérale) ; 21 jours si uropathie sous-jacente non corrigée ou autre antibiotique",
-        "remarques": "Relais oral : privilégier les antibiotiques à bonne diffusion prostatique, fluoroquinolones en priorité, même si des antibiotiques à spectre plus étroit sont sensibles. Alternative : Bactrim."
-      },
-      {
-        "titre": "Avec rétention d'urines ou immunodépression",
-        "premiereIntention": "C3G parentérale.",
-        "alternative": "",
-        "duree": "14 jours (fluoroquinolone, Bactrim ou bêtalactamine parentérale) ; 21 jours sinon",
-        "remarques": "Drainage des urines en cas de rétention aiguë."
-      },
-      {
-        "titre": "Avec signes de gravité",
-        "premiereIntention": "Idem pyélonéphrite avec signes de gravité : C3G + aminoside (céfotaxime 1 g x 3/24 h + amikacine 20 mg/kg/24 h).",
-        "alternative": "Si antécédent de BLSE dans les 6 derniers mois : Tazocilline ou méropénème + amikacine.",
-        "duree": "14 jours (fluoroquinolone, Bactrim ou bêtalactamine parentérale) ; 21 jours sinon",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Cholécystite aiguë",
-    "categorie": "Digestif",
-    "generalites": "Douleur de l'hypochondre droit + fièvre (inconstante) + syndrome inflammatoire (CRP toujours élevée). Bilan hépatique normal.\nDiagnostic confirmé par échographie : épaississement de la paroi vésiculaire > 3 mm, lithiase habituelle, voies biliaires non dilatées.\nConduite à tenir : hospitalisation, patient à jeun, avis du chirurgien viscéral, bilan préopératoire, 2 hémocultures, antibiothérapie IV rapide.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 24 et 31 du PDF ; tableau chirurgie viscérale (nov. 2014), p. 61",
-    "situations": [
-      {
-        "titre": "Cholécystite aiguë",
-        "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 1 g x 3/24 h IV\nou céfotaxime (CLAFORAN) : 1 g x 3/24 h IV + métronidazole (FLAGYL) : 500 mg x 3/24 h IV\n+ amikacine (AMIKLIN) 20 mg/kg/24 h sur 30 min si sepsis sévère, pendant 48 h",
-        "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/24 h per os ou IV\n+ métronidazole 500 mg x 3/24 h per os ou IV\n+ amikacine si sepsis sévère",
-        "duree": "Jusqu'à la cholécystectomie (le plus tôt possible), puis 48 h après l'opération",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Angiocholite",
-    "categorie": "Digestif",
-    "generalites": "Douleur de l'hypochondre droit + fièvre (inconstante) + ictère (inconstant) + syndrome inflammatoire. Bilan hépatique perturbé (cytolyse et/ou cholestase et/ou bilirubine conjuguée élevée). Dilatation des voies biliaires inconstante à l'échographie.\nConduite à tenir : hospitalisation, bilan préopératoire, 2 hémocultures, antibiothérapie IV rapide.\nPrise en charge spécialisée : sphinctérotomie endoscopique à discuter en urgence.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 24 et 31 du PDF ; tableau chirurgie viscérale (nov. 2014), p. 61",
-    "situations": [
-      {
-        "titre": "Angiocholite",
-        "premiereIntention": "Céfotaxime (CLAFORAN) : 1 g x 3/24 h IV\n+ métronidazole (FLAGYL) : 500 mg x 3/24 h IV\n+ amikacine 20 mg/kg/24 h si sepsis sévère, pendant 48 h",
-        "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/24 h per os ou IV\n+ métronidazole 500 mg x 3/24 h per os ou IV\n+ amikacine si sepsis sévère pendant 48 h",
-        "duree": "7 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Angiocholite sur prothèse biliaire",
-        "premiereIntention": "Pipéracilline-tazobactam (TAZOCILLINE) : 4 g x 3/jour\n+ amikacine 20 mg/kg (48 h)",
-        "alternative": "Ciprofloxacine 400 mg x 3/jour + métronidazole 500 mg x 3/jour + amikacine 20 mg/kg",
-        "duree": "7 jours",
-        "remarques": "Il s'agit de couvrir le pyocyanique."
-      }
-    ]
-  },
-  {
-    "nom": "Abcès hépatique",
-    "categorie": "Digestif",
-    "generalites": "Douleur de l'hypochondre droit + fièvre (inconstante) + douleur à l'ébranlement du foie. CRP élevée, cholestase fréquente. Diagnostic par échographie ou scanner.\nConduite à tenir : hospitalisation, bilan d'hémostase avant ponction, 2 hémocultures, sérologie amibienne si contexte évocateur.\nPonction de l'abcès avant l'antibiothérapie si possible (sauf amibiase certaine), sous contrôle radiologique. Antibiothérapie IV à débuter après la ponction, sauf si sepsis sévère.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 25 et 31 du PDF",
-    "situations": [
-      {
-        "titre": "Abcès hépatique bactérien",
-        "premiereIntention": "Céfotaxime (CLAFORAN) : 1 g x 3/24 h IV\n+ métronidazole (FLAGYL) : 500 mg x 3/24 h IV\n+ amikacine 20 mg/kg/24 h si sepsis sévère, pendant 48 h",
-        "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/24 h per os ou IV\n+ métronidazole 500 mg x 3/24 h per os ou IV\n+ amikacine si sepsis sévère pendant 48 h",
-        "duree": "3 semaines",
-        "remarques": ""
-      },
-      {
-        "titre": "Abcès amibien",
-        "premiereIntention": "Métronidazole seul.",
-        "alternative": "",
-        "duree": "10 jours",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Sigmoïdite diverticulaire",
-    "categorie": "Digestif",
-    "generalites": "Douleur de la fosse iliaque gauche + fièvre (inconstante) + syndrome inflammatoire. Diagnostic par scanner abdominal injecté. Formes compliquées : abcès péricolique ou pelvien, péritonite, fistules.\nConduite à tenir : hospitalisation jusqu'à l'avis spécialisé (gastro-entérologue ou chirurgien viscéral), patient à jeun, bilan préopératoire, 2 hémocultures, antibiothérapie IV rapide.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 25 et 32 du PDF",
-    "situations": [
-      {
-        "titre": "Sigmoïdite diverticulaire",
-        "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 1 g x 3/24 h IV\nou céfotaxime (CLAFORAN) : 1 g x 3/24 h IV + métronidazole (FLAGYL) : 500 mg x 3/24 h IV (surtout si forme compliquée)\n+ amikacine 20 mg/kg/24 h si sepsis sévère, pendant 48 h",
-        "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/24 h per os ou IV + métronidazole 500 mg x 3/24 h per os ou IV\nou amikacine + métronidazole",
-        "duree": "7 jours (7 à 10 jours selon la page 25 du guide)",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Diarrhée aiguë invasive",
-    "categorie": "Digestif",
-    "generalites": "Définition : plus de 3 selles liquides et/ou glairo-sanglantes par jour depuis moins de 2 semaines. Le plus souvent infectieuse.\nSigne de gravité : déshydratation (sujet âgé), troubles hémodynamiques, ballonnement important (ASP : colon > 7 cm, risque de perforation), rectorragies abondantes avec anémie aiguë.\nBilan : NFS, CRP, ionogramme, créatininémie, coproculture, 2 hémocultures si fièvre > 38,5 °C.\nTraitement symptomatique systématique : réhydratation, antispasmodiques, antiémétiques. Éviter les ralentisseurs du transit (lopéramide).\nTraitement spécifique non systématique : si immunodépression et facteur de gravité.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 11, 27 et 32 du PDF",
-    "situations": [
-      {
-        "titre": "Diarrhée invasive",
-        "premiereIntention": "Ofloxacine (OFLOCET) : 200 mg x 2/jour per os",
-        "alternative": "",
-        "duree": "5 jours",
-        "remarques": "Attention aux salmonelles résistantes aux fluoroquinolones."
-      },
-      {
-        "titre": "Forme sévère",
-        "premiereIntention": "Céfotaxime (CLAFORAN) IV et hospitalisation, en attendant l'antibiogramme. Le guide indique « 1x3g/24h » : posologie à confirmer par le référent.",
-        "alternative": "",
-        "duree": "",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Infection à Clostridioides difficile",
-    "categorie": "Digestif",
-    "generalites": "Diagnostic : test immuno-enzymatique (GDH + toxines A et B). Si résultats discordants : culture toxigénique.\nMesures associées : arrêt des antibiotiques et des IPP si possible, isolement contact (lavage des mains, désinfection à l'eau de Javel), rééquilibration hydro-électrolytique.\nFacteurs de gravité : âge > 65 ans, leucocytes > 15 G/l, albumine < 30 g/l, créatinine > 133 µmol/l, comorbidité.\nFacteurs de risque de récidive : âge > 65 ans, poursuite des antibiotiques, comorbidités, antécédent d'ICD, IPP, gravité initiale.\nRisque de rechute : 20 % dans les 2 mois après un premier épisode.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 29-30 du PDF (p. 32 : voir remarque)",
-    "situations": [
-      {
-        "titre": "1er épisode sans gravité",
-        "premiereIntention": "Métronidazole (FLAGYL) : 500 mg x 3/jour per os",
-        "alternative": "Fidaxomicine : 200 mg x 2/jour per os, à privilégier si risque élevé de récidive (≥ 2 facteurs de risque de récidive).",
-        "duree": "10 jours",
-        "remarques": "Facteurs de risque de récidive retenus : poursuite des antibiotiques, poursuite des IPP, comorbidité."
-      },
-      {
-        "titre": "Forme sévère",
-        "premiereIntention": "Vancomycine : 125 mg x 4/jour per os",
-        "alternative": "Fidaxomicine : 200 mg x 2/jour per os si risque élevé de récidive (≥ 1 facteur de risque).\nSi voie orale impossible : Flagyl 500 mg x 3/24 h IV + vancomycine par sonde nasogastrique, ou tigécycline 50 mg/12 h IV.",
-        "duree": "10 jours",
-        "remarques": "Incohérence dans le guide : la page 32 indique vancomycine 250 mg x 4/jour per os pour la colite pseudomembraneuse, contre 125 mg x 4/jour page 30. À faire trancher par le référent."
-      },
-      {
-        "titre": "1re récidive (avec ou sans gravité)",
-        "premiereIntention": "Fidaxomicine : 200 mg x 2/jour per os si résultat prouvé.",
-        "alternative": "Si tests discordants : vancomycine 125 mg x 4/jour per os en attendant la culture.",
-        "duree": "10 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Récidives multiples",
-        "premiereIntention": "Avis spécialisé (équipe mobile et gastro-entérologues).",
-        "alternative": "La transplantation fécale peut être une alternative.",
-        "duree": "",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Méningites bactériennes",
-    "categorie": "Neurologique",
-    "generalites": "Définition : > 5 éléments blancs/mm³ dans le LCS. Antibiothérapie = urgence thérapeutique : le pronostic dépend de la précocité du traitement.\nPrélever 5 tubes de LCR (2 cytobactériologie, 1 biochimie + lactates, 2 sérothèque). Glycémie veineuse au moment de la PL, 2 hémocultures avant antibiotiques, procalcitonine.\nScanner avant PL uniquement si : trouble de la vigilance (Glasgow ≤ 11), signes neurologiques focaux, crise d'épilepsie. Le scanner peut différer la PL, jamais l'antibiothérapie.\nAntibiothérapie AVANT la PL si : purpura fulminans, prise en charge hospitalière impossible dans les 90 min, contre-indication à la PL (trouble de l'hémostase, anticoagulant efficace, risque d'engagement). Dans ce cas : céfotaxime (CLAFORAN) 2 g IVL et avis du réanimateur.\nOrientation bactérienne : LCR trouble, > 100 éléments/mm³ à prédominance de PNN, protéinorachie > 0,4 g/l, glycorachie < 40 % de la glycémie, lactates ≥ 3,2 mmol/l. Méningite bactérienne très peu probable si lactates LCR < 3,2 mmol/l et procalcitonine < 0,5. Un examen direct négatif n'élimine pas le diagnostic.\nPenser à la listériose si : immunodépression, corticothérapie au long cours, grossesse, âge > 50 ans, atteinte des nerfs crâniens, LCR panaché.\nMéningo-encéphalite herpétique (encéphalite + LCR clair lymphocytaire sans hypoglycorachie) : aciclovir (ZOVIRAX) IV 10 mg/kg/8 h en urgence.\nMéningite tuberculeuse suspectée (lymphocytaire, hypoglycorachie, hyperprotéinorachie, troubles de conscience) : avis spécialisé.\nCorticothérapie associée si méningocoque ou pneumocoque documenté, ou méningite bactérienne présumée traitée en probabiliste : dexaméthasone 10 mg IV toutes les 6 h pendant 4 jours, avant ou avec la 1re dose d'antibiotique.\nRéanimation si : Glasgow ≤ 10, purpura extensif, instabilité hémodynamique, signes focaux, état de mal convulsif.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 39-42 et 38 du PDF",
-    "situations": [
-      {
-        "titre": "Examen direct positif : cocci Gram + (pneumocoque)",
-        "premiereIntention": "Céfotaxime (CLAFORAN) : 300 mg/kg/jour IV en 6 perfusions, ou en continu après dose de charge de 50 mg/kg sur 1 h",
-        "alternative": "Allergie aux bêtalactamines : vancomycine + fosfomycine",
-        "duree": "10 jours",
-        "remarques": "La perfusion continue et la dose de charge doivent être démarrées en même temps."
-      },
-      {
-        "titre": "Examen direct positif : cocci Gram - (méningocoque)",
-        "premiereIntention": "Céfotaxime (CLAFORAN) : 200 mg/kg/jour IV en 6 perfusions, ou en continu après dose de charge de 50 mg/kg sur 1 h",
-        "alternative": "Allergie aux bêtalactamines : lévofloxacine",
-        "duree": "7 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Examen direct positif : bacille Gram + (listériose)",
-        "premiereIntention": "Amoxicilline (CLAMOXYL) : 200 mg/kg/jour IV en 6 perfusions, ou en continu\n+ gentamicine (GENTALLINE) : 5 mg/kg/jour en perfusion de 30 min, 1 fois/24 h",
-        "alternative": "Allergie aux bêtalactamines : Bactrim",
-        "duree": "Amoxicilline 21 jours ; gentamicine 5 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Examen direct positif : bacilles Gram - (Haemophilus, E. coli)",
-        "premiereIntention": "Céfotaxime (CLAFORAN) : 200 mg/kg/jour IV en 6 perfusions, ou en continu après dose de charge de 50 mg/kg sur 1 h",
-        "alternative": "Allergie aux bêtalactamines : lévofloxacine",
-        "duree": "21 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Examen direct négatif, sans argument pour une listériose",
-        "premiereIntention": "Céfotaxime (CLAFORAN) : 300 mg/kg/jour IV en 6 perfusions, ou en continu après dose de charge de 50 mg/kg sur 1 h",
-        "alternative": "",
-        "duree": "Selon le germe identifié",
-        "remarques": "Le guide ne précise pas de durée dans ce cas."
-      },
-      {
-        "titre": "Examen direct négatif, avec arguments pour une listériose",
-        "premiereIntention": "Céfotaxime : 300 mg/kg/jour IV (comme ci-dessus)\n+ amoxicilline (CLAMOXYL) : 200 mg/kg/jour IV en 6 perfusions, ou en continu\n+ gentamicine : 5 mg/kg/jour en perfusion de 30 min, 1 fois/24 h",
-        "alternative": "",
-        "duree": "Selon le germe identifié",
-        "remarques": "Incohérence dans le guide : le tableau du choc septique (p. 38) indique 4 injections par jour, le tableau des méningites (p. 42) indique 6 perfusions. À faire trancher par le référent."
-      }
-    ]
-  },
-  {
-    "nom": "Prophylaxie autour d'un cas de méningocoque",
-    "categorie": "Neurologique",
-    "generalites": "But : éradiquer le portage de la souche virulente chez les sujets contacts, quel que soit leur statut vaccinal.\nSujet contact : personne exposée directement aux sécrétions rhino-pharyngées du cas dans les 10 jours précédant son hospitalisation (même toit ; sinon contact face à face à moins d'1 m, durée suffisante, ou bouche à bouche).\nSoignants concernés uniquement s'ils ont pratiqué sans masque chirurgical : intubation, examen ORL approfondi, prélèvement de gorge, aspiration, bronchoscopie, kinésithérapie respiratoire. Les autres personnels ne sont pas concernés.\nÀ réaliser au plus vite, si possible dans les 24 à 48 h après le diagnostic. Plus d'intérêt au-delà de 10 jours après le dernier contact.\nLe médecin hospitalier identifie les contacts familiaux, avec l'ARS. L'ARS identifie les contacts extra-familiaux.\nVaccination des contacts si sérogroupe A, C, Y ou W135 : au plus vite, dans les 10 jours après le début de l'hospitalisation du malade, avec les autorités sanitaires (ARS).",
-    "source": "Guide COMAI V9 (nov. 2018), p. 43-44 du PDF",
-    "situations": [
-      {
-        "titre": "Antibioprophylaxie de 1re intention",
-        "premiereIntention": "Rifampicine per os :\n- Adulte : 600 mg x 2/jour\n- Enfant : 10 mg/kg x 2/jour sans dépasser la dose adulte\n- Nouveau-né < 1 mois : 5 mg/kg x 2/jour",
-        "alternative": "Si contre-indication ou résistance :\n- Ciprofloxacine per os : 500 mg en dose unique\n- Ceftriaxone parentérale : adulte 250 mg, enfant 125 mg, en dose unique",
-        "duree": "2 jours (rifampicine)",
-        "remarques": "Rifampicine : à jeun ; colore urines et larmes en orange. Interaction avec la pilule : ajouter une contraception mécanique pendant le traitement et la semaine suivante. Grossesse : possible ; si prise dans les 3-4 jours avant l'accouchement, vitamine K1 0,5 à 1 mg IM ou IV lente au nouveau-né dès la naissance."
-      }
-    ]
-  },
-  {
-    "nom": "Choc septique et syndrome septique grave",
-    "categorie": "Sepsis",
-    "generalites": "URGENCE VITALE. Prévenir le médecin senior et appeler rapidement le réanimateur.\nSyndrome septique grave : dysfonction d'organe (PAS < 90 ou PAM < 65 mmHg, lactates > 2, PaO2 < 60 mmHg, confusion/Glasgow < 14, oligurie, créatinine > 177 µmol/l, plaquettes < 100 000, TP < 50 %, bilirubine > 34 µmol/l).\nChoc septique : persistance ou apparition malgré le remplissage d'une hypotension (PAS < 90 ou PAM < 65) ou de signes d'hypoperfusion (lactates > 4, oligurie).\nConduite à tenir : 2 voies veineuses, remplissage par bolus de colloïdes (500 ml/15 min) ou sérum physiologique, hémocultures, ECBU, prélèvements orientés, NFS, CRP, lactates, gaz du sang, créatinine, bilan hépatique, hémostase. Avis chirurgical si nécessaire. Transfert en réanimation si échec du remplissage au-delà de 60 min.\nAntibiothérapie probabiliste à démarrer dans les 3 heures, doses maximales, voie parentérale, dose de charge selon l'antibiotique. Le choix dépend de : communautaire ou associé aux soins, foyer présumé, antibiotiques récents, allergie, colonisation par bactérie multirésistante.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 36-38 du PDF",
-    "situations": [
-      {
-        "titre": "Pas de porte d'entrée évidente",
-        "premiereIntention": "Céfotaxime (CLAFORAN) 1 g x 3/24 h IV\n+ amikacine (AMIKLIN) 20 mg/kg/24 h\n+ métronidazole (FLAGYL) 500 mg x 3/24 h",
-        "alternative": "Allergie aux bêtalactamines : aztréonam (AZACTAM) 2 g x 3 à 4/24 h + vancomycine + amikacine + métronidazole",
-        "duree": "",
-        "remarques": ""
-      },
-      {
-        "titre": "Foyer cutané",
-        "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) 3 à 6 g IV/24 h en 3 à 6 injections\n+ gentamicine 7 mg/kg/24 h",
-        "alternative": "Allergie aux bêtalactamines : vancomycine + gentamicine",
-        "duree": "",
-        "remarques": "Voir la fiche dermohypodermites. Dose de gentamicine : 7 mg/kg ici, 5 mg/kg dans la fiche dermohypodermites : à clarifier avec le référent."
-      },
-      {
-        "titre": "Foyer digestif",
-        "premiereIntention": "Céfotaxime (CLAFORAN) 1 g x 3/24 h IV\n+ métronidazole (FLAGYL) 500 mg x 3/24 h",
-        "alternative": "Allergie aux bêtalactamines : aztréonam + métronidazole",
-        "duree": "",
-        "remarques": "Voir les fiches infections digestives."
-      },
-      {
-        "titre": "Foyer urinaire",
-        "premiereIntention": "Céfotaxime (CLAFORAN) 1 g x 3/24 h IV\n+ amikacine 20 mg/kg/24 h",
-        "alternative": "Allergie aux bêtalactamines : aztréonam + amikacine",
-        "duree": "",
-        "remarques": "Voir la fiche pyélonéphrite (critères élargis de couverture des BLSE)."
-      },
-      {
-        "titre": "Foyer pulmonaire",
-        "premiereIntention": "Céfotaxime (CLAFORAN) 1 g x 3/24 h IV\n+ macrolide : spiramycine (ROVAMYCINE) 1,5 M UI x 3 IV/24 h\nSi suspicion de légionellose : céfotaxime 1 g x 3/24 h IV + lévofloxacine (TAVANIC) 500 mg x 2/24 h",
-        "alternative": "Allergie aux bêtalactamines : lévofloxacine (TAVANIC) 500 mg x 2/24 h",
-        "duree": "",
-        "remarques": "Voir la fiche pneumonie."
-      },
-      {
-        "titre": "Foyer méningé",
-        "premiereIntention": "Voir la fiche méningites bactériennes (selon l'examen direct du LCR).",
-        "alternative": "",
-        "duree": "",
-        "remarques": "Penser à la listériose : rhombencéphalite, LCR panaché ou lymphocytaire, immunodépression, grossesse."
-      }
-    ]
-  },
-  {
-    "nom": "Neutropénie fébrile",
-    "categorie": "Hématologie-oncologie",
-    "generalites": "Définition : PNN < 0,5 G/l (ou attendus comme tels dans les 48 h) + fièvre > 38,3 °C en une prise ou ≥ 38 °C en 2 prises à 8 h d'intervalle. Risque plus élevé si PNN < 0,2 G/l et/ou neutropénie > 7 jours.\nBilan : examen clinique complet (KT, chambre implantable, bouche, périnée), 2 paires d'hémocultures périphériques à 1 h d'intervalle (± 1 paire sur KTC/CAV), ECBU, prélèvements des portes d'entrée, radio thoracique, NFS, CRP, ionogramme, bilan hépatique, glycémie. Si gravité : gaz du sang, lactates, LDH, hémostase, groupe, RAI.\nBas risque : durée < 7 j, sans gravité, sans comorbidité ni mucite, tumeurs solides, agranulocytose médicamenteuse.\nHaut risque : durée > 7 j, ou gravité, ou comorbidité (âge > 60 ans, diabète, insuffisance respiratoire, cardiaque ou rénale) ou mucite, hémopathies malignes.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 45-48 du PDF",
-    "situations": [
-      {
-        "titre": "Haut risque : URGENCE THÉRAPEUTIQUE (hospitalisation, isolement protecteur, antibiothérapie IV)",
-        "premiereIntention": "Pipéracilline-tazobactam : 4 g x 3/jour IV (x 4 si suspicion de pyocyanique)\n+ amikacine 20 mg/kg/jour en 1 injection pendant 48 h si choc septique, sepsis sévère ou colonisation préalable à P. aeruginosa\n+ vancomycine 15 mg/kg en dose de charge sur 1 h, puis 30 mg/kg/jour en continu, si suspicion d'infection du KTC, colonisation ou infection à SARM, infection de la peau et des tissus mous, mucite sévère, hypoperfusion/choc, ou hémoculture positive à Gram +",
-        "alternative": "Allergie grave aux bêtalactamines : ciprofloxacine 400 mg x 3/jour IV + amikacine 20 mg/kg/jour pendant 48 h + vancomycine (charge 15 mg/kg sur 1 h puis 30 mg/kg/jour en IVSE, avec dosage)",
-        "duree": "Infection non documentée et apyrexie : au moins toute la durée de la neutropénie. Infection documentée : durée habituelle de l'infection.",
-        "remarques": "Réévaluation à 72 h.\nInfection documentée : adapter à l'antibiogramme.\nFièvre persistante sans documentation : rechercher une infection fongique invasive ou virale (prélèvements, sérologies, antigénémie aspergillaire, TDM thorax) et une cause non infectieuse ; avis pour traitement antifongique et/ou antiviral.\nVoir les fiches dosages (aminosides, glycopeptides)."
-      },
-      {
-        "titre": "Bas risque",
-        "premiereIntention": "Voie orale envisageable (conditions ci-dessous) :\nciprofloxacine 750 mg x 2/jour + amoxicilline-acide clavulanique 1 g x 3/jour",
-        "alternative": "Allergie grave aux bêtalactamines : ciprofloxacine 400 mg x 3/jour IV + amikacine 20 mg/kg/jour pendant 48 h + vancomycine (charge 15 mg/kg sur 1 h puis 30 mg/kg/jour en IVSE, avec dosage)",
-        "duree": "",
-        "remarques": "Voie orale seulement si : pas de trouble digestif ni mucite, bonne compréhension du patient, conditions socio-psychologiques adéquates, bonne coopération avec le médecin traitant et les soins à domicile, trajet domicile-hôpital < 2 h, contact téléphonique possible 24 h/24.\nAvis spécialisé (cancérologue, infectiologue) avant tout retour à domicile. Isolement protecteur tant que le patient est à l'hôpital."
-      }
-    ]
-  },
-  {
-    "nom": "Infection de chambre implantable",
-    "categorie": "Hématologie-oncologie",
-    "generalites": "Colonisation : 2 hémocultures sur KT positives au même germe, sans signe général ni local, sans hémoculture périphérique positive.\nBactériémie liée au KT : temps différentiel de pousse (KT/périphérie) ≥ 2 h, pousse plus précoce sur le KT, hémocultures prélevées en même temps avec le même volume (> 10 ml/flacon). Culture de KT positive si ≥ 10³ UFC/ml. Se méfier d'une seule hémoculture positive sans signe clinique (contamination possible).\nGermes : staphylocoques à coagulase négative (S. epidermidis +++), entérobactéries, S. aureus, P. aeruginosa, levures.\nAblation systématique si : signes locaux (tunnellite, infection de loge), complications (sepsis sévère, choc, thrombophlébite septique, endocardite, ostéomyélite), germe S. aureus / P. aeruginosa / Candida, échec du traitement conservateur (hémoculture positive à H72, fièvre > 48 h).\nSans indication d'ablation : traitement conservateur = antibiothérapie systémique + verrou antibiotique.\nBactériémie à S. aureus liée au KT : 23 % d'endocardites. Hémoculture périphérique systématique à H72, ETT systématique entre J5 et J7, ETO si fièvre persistante > 48 h, hémoculture H72 positive, signes d'endocardite ou ETT douteuse. Écho-doppler de la veine du KT si signes locaux ou évolution défavorable.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 49-52 du PDF",
-    "situations": [
-      {
-        "titre": "Antibiothérapie probabiliste : neutropénie, sepsis sévère, KT fémoral ou autre foyer à BGN",
-        "premiereIntention": "Vancomycine (dose de charge puis IVSE)\n+ Tazocilline 4 g x 3 à 4/24 h (imipénème ou ertapénème si colonisation BLSE)\n+ amikacine 20 mg/kg/24 h (si sepsis sévère ou colonisation BLSE)",
-        "alternative": "",
-        "duree": "14 jours",
-        "remarques": "Antibiothérapie initiale IV sur veine périphérique, chambre non utilisée. Le guide note « VANCO 2 mg/h après dose de charge » : posologie à vérifier par le référent."
-      },
-      {
-        "titre": "Antibiothérapie probabiliste : aucun de ces facteurs",
-        "premiereIntention": "Vancomycine\n+ gentamicine 5 mg/kg/24 h pendant 48 h",
-        "alternative": "",
-        "duree": "14 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Adaptation au germe",
-        "premiereIntention": "Cocci Gram + : glycopeptide\nBGN : Tazocilline + amikacine\nLevures : caspofungine\nPuis selon l'antibiogramme.",
-        "alternative": "",
-        "duree": "Staphylocoque à coagulase négative : 7 jours si ablation. Infection de loge sans bactériémie : 7 jours. S. aureus : 14 jours si chambre enlevée, sans endocardite, thrombophlébite ni localisation secondaire ; sinon 4 semaines.",
-        "remarques": ""
-      },
-      {
-        "titre": "Verrou local d'antibiotique (traitement conservateur)",
-        "premiereIntention": "SCN : vancomycine, 10 jours\nBGN : amikacine, 14 jours\nVolume 3 ml à 5 mg/ml, laissé 24 h (au moins 12 h de contact), renouvelé toutes les 24 h.",
-        "alternative": "",
-        "duree": "10 à 14 jours",
-        "remarques": "Chambre non utilisée entre les verrous. Avant chaque verrou : réaspirer le précédent (5 ml, jeté), rincer avec 7 ml de sérum physiologique, injecter 3 ml de sérum physiologique puis 3 ml de la solution antibiotique. Ne pas rincer ni héparine après. Aiguille de Huber changée au 1er verrou puis laissée 7 jours, pansement toutes les 72 h. Hémoculture sur KT le jour de la fin du traitement.\nPréparation vancomycine : 125 mg dans 10 ml d'EPPI, compléter à 25 ml avec du sérum physiologique (5 mg/ml). Préparation amikacine : 50 mg (1 ml) dans 9 ml de sérum physiologique (5 mg/ml)."
-      }
-    ]
-  },
-  {
-    "nom": "Infection du pied diabétique",
-    "categorie": "Peau et tissus mous",
-    "generalites": "Grader la lésion : stade 1 pas d'infection ; stade 2 dermohypodermite non extensive (signes inflammatoires < 2 cm) ; stade 3 dermohypodermite extensive (> 2 cm), sans ou avec nécrose ; stade 4 signes systémiques.\nHospitaliser en diabétologie les stades 2, 3 et 4. Stade 1 : avis diabétologue systématique avant sortie.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 34 du PDF",
-    "situations": [
-      {
-        "titre": "Stade 1 : pas d'infection",
-        "premiereIntention": "Pas d'antibiothérapie.",
-        "alternative": "",
-        "duree": "",
-        "remarques": "Avis du diabétologue avant la sortie."
-      },
-      {
-        "titre": "Stade 2",
-        "premiereIntention": "Pas d'antibiothérapie en urgence ; effectuer des prélèvements avant.",
-        "alternative": "",
-        "duree": "",
-        "remarques": ""
-      },
-      {
-        "titre": "Stades 3 et 4",
-        "premiereIntention": "Antibiothérapie systématique, probabiliste, après 2 séries d'hémocultures et, si possible, prélèvement local par curetage-écouvillonnage de la plaie. Le choix dépend de l'aspect local des lésions.",
-        "alternative": "",
-        "duree": "",
-        "remarques": "Le guide renvoie à un tableau (« cf tableau ») qui ne figure pas dans le PDF fourni : aucune molécule ni posologie n'est donc indiquée ici. À compléter avec le référent."
-      }
-    ]
-  },
-  {
-    "nom": "Accès palustre de l'adulte",
-    "categorie": "Parasitologie",
-    "generalites": "Signes de gravité cliniques : défaillance neurologique (prostration, confusion, Glasgow < 11, convulsions), détresse respiratoire (FR > 30/min, SaO2 < 92 %), défaillance circulatoire (PAS < 80 mmHg), saignements, ictère, hémoglobinurie macroscopique.\nSignes de gravité biologiques : Hb < 7 g/dl, insuffisance rénale sévère (créatinine > 265 µmol/l), hypoglycémie (< 2,2 mmol/l), lactates > 2 mmol/l, acidose (pH < 7,35 ou bicarbonates < 15), parasitémie ≥ 4 %, bilirubine > 50 µmol/l, hypoxie < 60 mmHg.\nTraitement ambulatoire possible seulement si : absence de signe de gravité, pas d'échec d'un 1er traitement, pas de facteur de risque (sujet âgé, cardiopathie, splénectomie), pas de grossesse, bonne observance garantie, délivrance immédiate du traitement par la pharmacie, patient entouré, pas de vomissements, parasitémie < 2 %, plaquettes > 50 000/mm³, Hb > 10 g/dl, créatinine < 150 µmol/l, suivi possible à J3, J7 et J28. Après une 1re prise sans vomissement dans les 2 h.\nSuivi : frottis-goutte épaisse à J3, J7 et J28 ; NFS à J7, J14, J21 et J28 si accès grave (hémolyse retardée avec les dérivés de l'artémisinine).",
-    "source": "Guide COMAI V9 (nov. 2018), p. 53 du PDF (mise en page en tableau difficile à lire : à relire sur le document source)",
-    "situations": [
-      {
-        "titre": "P. falciparum sans signe de gravité",
-        "premiereIntention": "1re intention : ACT = EURARTESIM, à jeun avec de l'eau, 1 prise par 24 h pendant 3 jours (ECG avant traitement).\nAdulte < 75 kg : 3 cp ; > 75 kg : 4 cp (< 36 kg et enfant > 5 kg : voir Vidal).",
-        "alternative": "2e intention : atovaquone-proguanil (MALARONE) : 4 cp en une prise toutes les 24 h pendant 3 jours, au milieu d'un repas riche en graisses. Enfant > 5 kg et adulte ; autorisé pendant la grossesse si nécessaire.",
-        "duree": "3 jours",
-        "remarques": "Contre-indications d'Eurartesim : grossesse, allongement du QT. Si vomissements ou critères non remplis : hospitalisation, quinine IV puis relais per os par ACT dès que le patient ne vomit plus."
-      },
-      {
-        "titre": "P. vivax, P. ovale, P. malariae",
-        "premiereIntention": "Chloroquine (NIVAQUINE) : 25 mg/kg sur 3 jours\nou ACT + primaquine",
-        "alternative": "",
-        "duree": "3 jours (chloroquine)",
-        "remarques": ""
-      },
-      {
-        "titre": "Accès grave (au moins 1 signe de gravité)",
-        "premiereIntention": "Appel immédiat du réanimateur de garde. Hospitalisation en réanimation ou unité de surveillance spécialisée.\nArtésunate IV (MALACEF) : 2,4 mg/kg à H0, H12, H24, H48, H72, puis 1 fois/24 h (au moins les 3 premières doses).\nRelais per os dès amélioration par ACT (traitement complet).",
-        "alternative": "",
-        "duree": "7 jours",
-        "remarques": "ATU nominative à validation rétrospective."
-      }
-    ]
-  },
-  {
-    "nom": "Tuberculose",
-    "categorie": "Pulmonaire",
-    "generalites": "Démarrer le traitement est rarement une urgence. Sérologie VIH systématique. Déclaration obligatoire à l'ARS, qui préviendra le CLAT. Prise en charge à 100 %.\nDocumenter la souche (résistances possibles). Isolement respiratoire pour les formes pulmonaires (masque FFP2 soignants, masque chirurgical patient).\n\n[[image]]\n\nBilan initial : examen clinique complet, poids, NFS, ionogramme, créatinine, ASAT/ALAT, acide urique, ECG, radiographie thoracique, IDR à la tuberculine (à préférer au Quantiféron ; à éviter si tuberculose certaine). BK crachats 3 jours de suite (ou tubages gastriques), BK urines si leucocyturie, prélèvements spécifiques selon la localisation (préciser « recherche de mycobactéries » au laboratoire).\nSurveillance : examen clinique et poids 1x/mois, observance, fond d'œil/champ visuel/vision des couleurs (risque de névrite optique sous éthambutol), NFS et ASAT/ALAT à J3/J7, J14, J30 puis tous les mois. L'augmentation de l'acide urique est normale sous traitement (ne pas traiter si asymptomatique). Récupérer l'antibiogramme.\nCorticothérapie (0,5 à 1 mg/kg) si atteinte neuro-méningée, péricardique, ou miliaire hypoxémique avec détresse respiratoire.\nPenser à déparasiter les patients à risque par Stromectol.",
-    "image": "tuberculose_masque.png",
-    "imagePosition": "milieu",
-    "source": "Guide COMAI V9 (nov. 2018), p. 54-55 du PDF",
-    "situations": [
-      {
-        "titre": "Traitement standard",
-        "premiereIntention": "Quadrithérapie pendant 2 mois (PERI), puis bithérapie (RI) pendant 4 mois :\n- Isoniazide : 5 mg/kg\n- Rifampicine : 10 mg/kg\n- Pyrazinamide : 30 mg/kg (Pirilène : 2 g maximum)\n- Éthambutol : 20 mg/kg",
-        "alternative": "",
-        "duree": "6 mois (2 mois + 4 mois)",
-        "remarques": "Rifater (P+R+I) et Rifinah (R+I) : intéressants pour l'observance. Adapter les doses à la fonction rénale. Isoniazide et rifampicine à jeun.\nRifampicine : nombreuses interactions (contraception œstroprogestative, immunosuppresseurs, AVK, inhibiteurs de protéase). Colore les urines et les larmes en orange (lentilles)."
-      },
-      {
-        "titre": "Tuberculose neuro-méningée, osseuse ou résistante",
-        "premiereIntention": "Durée prolongée : avis spécialisé.",
-        "alternative": "",
-        "duree": "Au moins 9 mois en cas de résistance",
-        "remarques": "En cas de résistance : avis spécialisé, ne pas hésiter à appeler le CNR de la Pitié-Salpêtrière."
-      }
-    ]
-  },
-  {
-    "nom": "Infections sexuellement transmissibles (IST)",
-    "categorie": "Gynécologie et IST",
-    "generalites": "Recommandations 2016 de la SFD, telles que reprises dans le guide.\nGonococcie : le céfixime ne doit plus être utilisé (résistances). Toujours associer un traitement actif sur Chlamydia.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 56 du PDF",
-    "situations": [
-      {
-        "titre": "Gonococcie génitale non compliquée",
-        "premiereIntention": "Ceftriaxone : 500 mg IM en dose unique (recommandée en particulier pour les formes pharyngées)\n+ traitement actif sur Chlamydia",
-        "alternative": "Allergie aux bêtalactamines (alternatives bien moins efficaces) :\n- azithromycine 2 g PO (intolérances, résistance)\n- gentamicine 240 mg IM en dose unique (diffusion pharyngée moyenne)\n- ciprofloxacine 500 mg PO en dose unique (résistances ~ 50 %)",
-        "duree": "Dose unique",
-        "remarques": "Contrôle de l'éradication à J7 et adaptation à l'antibiogramme si nécessaire."
-      },
-      {
-        "titre": "Chlamydia trachomatis",
-        "premiereIntention": "Doxycycline PO : 100 mg x 2/jour\nou azithromycine PO : 1 g en dose unique",
-        "alternative": "En cas d'échec : érythromycine PO 500 mg x 2/jour ou ofloxacine PO 200 mg x 2/jour",
-        "duree": "7 jours (doxycycline, et alternatives)",
-        "remarques": ""
-      },
-      {
-        "titre": "Mycoplasma genitalium",
-        "premiereIntention": "Azithromycine PO : 500 mg à J1, puis 250 mg/jour de J2 à J5\nou josamycine PO : 1 g x 2/jour",
-        "alternative": "En cas d'échec et d'infection confirmée : moxifloxacine PO 400 mg/jour, à discuter",
-        "duree": "Azithromycine 5 jours ; josamycine 14 jours ; moxifloxacine 10 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Syphilis précoce (< 1 an depuis le chancre)",
-        "premiereIntention": "Benzathine benzylpénicilline : 2,4 MU en dose unique",
-        "alternative": "Allergie aux bêtalactamines : doxycycline PO 100 mg x 2/jour pendant 14 jours\nAllergie aux bêtalactamines et grossesse : désensibilisation à la pénicilline",
-        "duree": "Dose unique",
-        "remarques": ""
-      },
-      {
-        "titre": "Syphilis tardive",
-        "premiereIntention": "Benzathine benzylpénicilline IM : 2,4 MU par semaine",
-        "alternative": "",
-        "duree": "3 semaines",
-        "remarques": ""
-      },
-      {
-        "titre": "Syphilis neurologique",
-        "premiereIntention": "Pénicilline G IV : 20 MU/jour",
-        "alternative": "Allergie aux bêtalactamines : désensibilisation à la pénicilline",
-        "duree": "10 à 15 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Chancre mou (Haemophilus ducreyi)",
-        "premiereIntention": "Azithromycine PO : 1 g en dose unique\nou ceftriaxone IM : 250 mg en dose unique (en France, le 1er conditionnement est de 500 mg)",
-        "alternative": "Ciprofloxacine PO 500 mg x 2/jour pendant 3 jours\nou érythromycine PO 1 g x 2/jour pendant 7 jours",
-        "duree": "Dose unique (azithromycine, ceftriaxone)",
-        "remarques": ""
-      },
-      {
-        "titre": "Lymphogranulomatose vénérienne (maladie de Nicolas-Favre)",
-        "premiereIntention": "Doxycycline PO : 100 mg x 2/jour",
-        "alternative": "Érythromycine PO : 500 mg x 4/jour",
-        "duree": "21 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Donovanose",
-        "premiereIntention": "Azithromycine PO : 1 g par semaine\nou érythromycine PO : 1 g x 2/jour",
-        "alternative": "Ofloxacine PO 200 mg x 2/jour ou ciprofloxacine PO 500 mg x 2/jour",
-        "duree": "21 jours",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Infections génitales hautes (IGH)",
-    "categorie": "Gynécologie et IST",
-    "generalites": "Salpingites, endométrites, abcès tubo-ovariens, pelvipéritonites d'origine génitale. Asymptomatiques dans 70 à 75 % des cas.\nCritères majeurs : douleurs pelviennes spontanées ET douleur annexielle provoquée et/ou à la mobilisation utérine.\nExamens : prélèvements cervico-vaginaux (2 écouvillons cul-de-sac vaginal, 2 endocol, PCR Chlamydia/Mycoplasma genitalium/gonocoque, culture gonocoque), ablation et envoi du DIU, NFS, CRP, βHCG, 2 hémocultures si T° > 38,4 °C ou frissons, échographie pelvienne systématique. Si diagnostic confirmé : sérologies VIH, VHB, VHC, TPHA, VDRL.\nFormes compliquées : abcès tubo-ovarien, pelvipéritonite, péri-hépatite, sepsis sévère ou choc, formes récidivantes.\nHospitalisation si : forme compliquée, troubles digestifs, impossibilité ou échec du traitement ambulatoire, incertitude diagnostique, adolescente, immunodépression.\nTriple antibiothérapie à débuter après les prélèvements, active sur Chlamydia, gonocoque, mycoplasmes, streptocoques, entérobactéries et anaérobies. À adapter à 48-72 h.\nChirurgie si abcès tubo-ovarien (drainage sous cœlioscopie ou scanner, surtout si collection > 3 cm) ou forme grave d'emblée.\nMesures associées : repos, antalgiques (pas d'AINS), anticoagulation préventive si abcès pelvien, contraception œstroprogestative en l'absence de contre-indication.\nDoxycycline contre-indiquée si grossesse ou allaitement.\nDépistage et traitement systématique du ou des partenaires : traitement monodose azithromycine 1 g per os + ceftriaxone 1 g IM (ou IV) ; PCR Chlamydia et gonocoque sur 1er jet d'urines, sérologies VIH, VHB, VHC.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 57-59 du PDF",
-    "situations": [
-      {
-        "titre": "IGH non compliquée (traitement ambulatoire, voie orale)",
-        "premiereIntention": "Ceftriaxone 1 g IV ou IM en dose unique\n+ métronidazole 500 mg x 2/jour per os\n+ doxycycline 100 mg x 2/jour per os",
-        "alternative": "Allergie à la pénicilline : ciprofloxacine 500 mg en dose unique + métronidazole 500 mg x 2/jour per os + doxycycline 100 mg x 2/jour per os",
-        "duree": "14 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "IGH compliquée (hospitalisation, antibiothérapie IV, drainage des abcès +/-)",
-        "premiereIntention": "Céfotaxime 1 g x 3/jour IV\n+ métronidazole 500 mg x 3/jour IV puis per os\n+ doxycycline 100 mg x 2/jour per os",
-        "alternative": "Allergie à la pénicilline : lévofloxacine 500 mg x 2/jour per os + métronidazole 500 mg x 3/jour IV ou per os + doxycycline 100 mg x 2/jour per os",
-        "duree": "21 jours",
-        "remarques": "Le texte du guide indique 14 jours (21 jours si abcès drainés), et le tableau 21 jours pour les IGH compliquées."
-      }
-    ]
-  },
-  {
-    "nom": "Endométrite du post-partum",
-    "categorie": "Gynécologie et IST",
-    "generalites": "Signes dans les semaines suivant l'accouchement : fièvre, douleurs pelviennes, lochies fétides ou leucorrhées ou métrorragies anormales, douleur à la mobilisation utérine.\nÉchographie pelvienne (rétention, collection annexielle). Bilan : NFS, CRP, βHCG (post-abortum), prélèvements génitaux, 2 hémocultures si T° > 38,4 °C ou frissons.\nAntibiothérapie parentérale empirique active sur streptocoque, entérocoque, entérobactéries et anaérobies, adaptée secondairement. Chirurgie si suspicion de rétention trophoblastique ou de collection annexielle.\nFièvre persistante à J5 : rechercher un abcès profond ou une thrombose pelvienne profonde (scanner injecté ou IRM).\nDoxycycline contre-indiquée si grossesse ou allaitement ; clindamycine contre-indiquée si allaitement.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 58-59 du PDF",
-    "situations": [
-      {
-        "titre": "Endométrite non compliquée",
-        "premiereIntention": "Amoxicilline-acide clavulanique : 1 g x 3/jour IV\nRelais per os dès amélioration clinique et biologique.",
-        "alternative": "Allergie à la pénicilline : clindamycine 600 mg x 3-4/jour IV + gentamicine 5 mg/kg/jour IV (arrêt de la gentamicine à 48-72 h si adaptation possible).\nSi absence de documentation : clindamycine + lévofloxacine 500 mg x 2/jour.",
-        "duree": "10 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Endométrite compliquée (abcès tubaire)",
-        "premiereIntention": "Céfotaxime 1 g x 3/jour IV\n+ métronidazole 500 mg x 3/jour\n+ doxycycline 100 mg x 2/jour\nDiscuter l'arrêt de la doxycycline selon les résultats microbiologiques.",
-        "alternative": "Allergie à la pénicilline : lévofloxacine 500 mg x 2/jour + métronidazole 500 mg x 3/jour + doxycycline 100 mg x 2/jour",
-        "duree": "14 jours",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Infection à Helicobacter pylori",
-    "categorie": "Digestif",
-    "generalites": "Schéma décisionnel du guide (arbre de décision) transcrit en texte : sa mise en page est difficile à lire, à relire sur le document source.\nIdéalement : étude de la sensibilité (gastroscopie + biopsies + antibiogramme), puis traitement guidé.\nContrôle de l'éradication : test respiratoire à l'urée marquée au moins 1 mois après l'arrêt des antibiotiques et au moins 15 jours après l'arrêt des IPP.\nPosologies : amoxicilline 1 g matin et soir ; clarithromycine 500 mg matin et soir ; lévofloxacine 500 mg en 1 prise/jour ; métronidazole 500 mg matin et soir ; Pyléra (bismuth + tétracycline + métronidazole) 3 gélules x 4/jour ; IPP matin et soir (lansoprazole 30 mg matin et soir, pendant le repas).",
-    "source": "Guide COMAI V9 (nov. 2018), p. 28 du PDF",
-    "situations": [
-      {
-        "titre": "Traitement guidé : sensible à la clarithromycine",
-        "premiereIntention": "Trithérapie : IPP + amoxicilline + clarithromycine",
-        "alternative": "",
-        "duree": "10 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Traitement guidé : résistant à la clarithromycine",
-        "premiereIntention": "Si sensible à la lévofloxacine : trithérapie IPP + amoxicilline + lévofloxacine.\nSinon : quadrithérapie avec bismuth (IPP + Pyléra).",
-        "alternative": "",
-        "duree": "10 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Traitement probabiliste (sensibilité non étudiée)",
-        "premiereIntention": "Quadrithérapie concomitante : IPP + amoxicilline + clarithromycine + métronidazole\nou quadrithérapie avec bismuth (IPP + Pyléra)",
-        "alternative": "",
-        "duree": "Concomitante : 14 jours ; avec bismuth : 10 jours",
-        "remarques": "Test respiratoire de contrôle. Si échec : gastroscopie + biopsies pour étude de la sensibilité aux antibiotiques."
-      }
-    ]
-  },
-  {
-    "nom": "Appendicite aiguë (antibiothérapie chirurgicale)",
-    "categorie": "Chirurgie viscérale",
-    "generalites": "Tableau « Antibiothérapie curative en chirurgie viscérale » (novembre 2014). Germes : entérobactéries, anaérobies.",
-    "source": "Guide COMAI, tableau chirurgie viscérale (nov. 2014), p. 61-62 du PDF",
-    "situations": [
-      {
-        "titre": "Appendicite simple",
-        "premiereIntention": "Céfoxitine : 2 g",
-        "alternative": "Ofloxacine 200 mg x 2/jour + métronidazole 500 mg x 3/jour",
-        "duree": "Une seule dose",
-        "remarques": ""
-      },
-      {
-        "titre": "Appendicite gangréneuse",
-        "premiereIntention": "Céfoxitine : 2 g x 3/jour",
-        "alternative": "Ofloxacine 200 mg x 2/jour + métronidazole 500 mg x 3/jour",
-        "duree": "24 h",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Péritonites communautaires",
-    "categorie": "Chirurgie viscérale",
-    "generalites": "Germes : entérobactéries, anaérobies (+ entérocoque en cas de choc). Antifongique uniquement si examen direct positif à levure.\nCéfotaxime (CLAFORAN) 1 g x 3 remplace la ceftriaxone, en raison d'une moindre sélection de résistances dans le tube digestif.\nAmikacine (AMIKLIN) 20 mg/kg en 1 fois sur 30 min, 48 h (ou 1 seule dose si insuffisance rénale), à préférer à la gentamicine.",
-    "source": "Guide COMAI, tableau chirurgie viscérale (nov. 2014), p. 61-62 du PDF",
-    "situations": [
-      {
-        "titre": "Péritonite simple",
-        "premiereIntention": "Céfotaxime 1 g x 3/jour + métronidazole 500 mg x 3/jour\nSi examen direct positif à levure seulement : fluconazole 800 mg à J1 puis 400 mg/jour",
-        "alternative": "Amikacine 20 mg/kg + métronidazole 500 mg x 3/jour",
-        "duree": "24 h : plaie pénétrante abdominale avec ouverture du tube digestif opérée dans les 12 h\n48 h : péritonite localisée (dont abcès appendiculaire), ulcère gastrique ou duodénal perforé\n3 à 5 jours : autres (diffuses, chirurgie < 12 h...)",
-        "remarques": ""
-      },
-      {
-        "titre": "Péritonite avec critère de gravité (péritonite stercorale, comorbidité, retard thérapeutique > 12 h)",
-        "premiereIntention": "Céfotaxime 1 g x 3/jour + métronidazole 500 mg x 3/jour\n+ fluconazole 800 mg à J1 puis 400 mg/jour",
-        "alternative": "Amikacine 20 mg/kg + métronidazole 500 mg x 3/jour + ofloxacine (OFLOCET) 200 mg x 2/jour",
-        "duree": "7 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Péritonite avec état de choc",
-        "premiereIntention": "Pipéracilline-tazobactam 4 g x 3/jour + amikacine 20 mg/kg (48 h)\n+ caspofungine (CANCIDAS) 70 mg à J1 puis 50 mg/jour si examen direct positif à levure et/ou origine sus-mésocolique (entérocoque à couvrir)",
-        "alternative": "Amikacine 20 mg/kg + métronidazole 500 mg x 3/jour + ofloxacine 200 mg x 2/jour\n+ caspofungine 70 mg à J1 puis 50 mg/jour (mêmes conditions)",
-        "duree": "7 jours ; caspofungine à réévaluer selon les prélèvements (à 48 h selon l'identification de la levure)",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Péritonites postopératoires",
-    "categorie": "Chirurgie viscérale",
-    "generalites": "Germes : entérobactéries, anaérobies, Pseudomonas, + entérocoque.\nBMR connue : prendre l'avis du référent infectieux.\nAmikacine 20 mg/kg en 1 fois sur 30 min, 48 h (ou 1 seule dose si insuffisance rénale).",
-    "source": "Guide COMAI, tableau chirurgie viscérale (nov. 2014), p. 62 du PDF",
-    "situations": [
-      {
-        "titre": "Péritonite simple (pas de critère de gravité, reprise précoce, pas de BMR connue) ou compliquée (gravité, comorbidité, retard > 12 h)",
-        "premiereIntention": "Pipéracilline-tazobactam (TAZOCILLINE) : 4 g x 3/jour\n+ amikacine 20 mg/kg (48 h)\nSi examen direct positif à levure seulement : caspofungine 70 mg à J1 puis 50 mg/jour",
-        "alternative": "Ciprofloxacine 400 mg x 3/jour + métronidazole 500 mg + amikacine 20 mg/kg (48 h)",
-        "duree": "7 jours",
-        "remarques": "Dans le tableau du guide, l'association à l'amikacine est ambiguë (mise en page) : à confirmer avec le référent."
-      },
-      {
-        "titre": "BMR connue",
-        "premiereIntention": "Prendre l'avis du référent infectieux.",
-        "alternative": "",
-        "duree": "7 jours",
-        "remarques": ""
-      },
-      {
-        "titre": "Avec état de choc",
-        "premiereIntention": "Schéma ci-dessus\n+ caspofungine 70 mg à J1 puis 50 mg/jour si examen direct positif à levure et/ou origine sus-mésocolique",
-        "alternative": "Alternative + caspofungine 70 mg à J1 puis 50 mg/jour",
-        "duree": "Caspofungine réévaluée en fonction des prélèvements",
-        "remarques": ""
-      }
-    ]
-  },
-  {
-    "nom": "Aminosides : utilisation et dosage",
-    "categorie": "Outils",
-    "generalites": "Comment les utiliser\n- Toujours en association.\n- Traitement court, habituellement 2 jours (sauf cas particulier).\n- Toujours en dose unitaire journalière (DUJ), pour améliorer l'activité antimicrobienne tout en diminuant le risque de néphrotoxicité et d'ototoxicité.\n- Gentamicine : à préférer pour les bactéries Gram + (staphylocoques, streptocoques, entérocoques).\n- Amikacine : à préférer pour les bactéries Gram - (P. aeruginosa, entérobactéries).\n\nPourquoi doser\n- Le pic reflète l'efficacité.\n- Le taux résiduel est corrélé au risque de toxicité.\n\nQuand doser\n- Traitement < 3 jours : dosage nécessaire si autres traitements néphrotoxiques, insuffisance rénale et/ou âge > 65 ans, injection de produits iodés, conditions hémodynamiques instables (réanimation).\n- Traitement > 3 jours : dosage systématique.\n\nComment prélever\n- Sur tube sec.\n- Résiduel : immédiatement avant une nouvelle injection.\n- Pic : 30 min à 1 h après une injection IM ou SC, ou 30 min après la fin d'une perfusion de 30 min, au bras opposé.\n\nComment interpréter\n- Résiduel trop élevé : risque de toxicité, espacer les injections.\n- Pic trop bas : manque d'efficacité, augmenter la dose unitaire.\n- Résultats corrects : contrôler 2 fois par semaine pour les traitements longs.\n\nLes taux recommandés figurent dans la fiche « Taux cibles des dosages ».",
-    "source": "Guide COMAI V9 (nov. 2018), p. 7 du PDF"
-  },
-  {
-    "nom": "Glycopeptides : utilisation et dosage",
-    "categorie": "Outils",
-    "generalites": "Comment les utiliser\n- Spectre étroit : bactéries Gram +.\n- Teicoplanine : 5 doses de charge (1 injection toutes les 12 h), puis 1 injection par jour.\n- Vancomycine : en IVSE (plus efficace, mieux tolérée), après une dose de charge.\n- Débuter si possible par la vancomycine ; relais possible par la teicoplanine après avis d'un infectiologue.\n\nComment prélever\n- Sur tube sec.\n- Vancomycine : si < 3 jours de traitement, pas de dosage systématique sauf insuffisance rénale ou conditions hémodynamiques instables ; si > 3 jours, dosage systématique. Après modification de posologie, attendre au moins 24 h avant de redoser.\n- Vancomycine, taux résiduel : en discontinu, juste avant l'injection ; en IVSE, à n'importe quel moment (taux continu).\n- Teicoplanine : taux résiduel à la fin de la dose de charge, avant la 6e injection.\n- En cas de résultat correct : contrôle 1 fois par semaine.\n\nComment interpréter\n- Un taux résiduel trop bas alerte sur un risque d'inefficacité (antibiotiques temps-dépendants) : augmenter la dose journalière.\n\nLes taux recommandés figurent dans la fiche « Taux cibles des dosages ».",
-    "image": "glycopeptides.png",
-    "imagePosition": "bas",
-    "source": "Guide COMAI V9 (nov. 2018), p. 8 du PDF"
-  },
-  {
-    "nom": "Taux cibles des dosages et laboratoires",
-    "categorie": "Outils",
-    "generalites": "Gentamicine (1 fois/24 h)\n- Résiduel (avant la perfusion) : < 0,5 mg/l\n- Pic (30 min après la fin de la perfusion) : 15 à 25 mg/l\n\nAmikacine (1 fois/24 h)\n- Résiduel (avant la perfusion) : < 0,5 mg/l\n- Pic (30 min après la fin de la perfusion) : 40 à 60 mg/l\n\nVancomycine\n- Administration discontinue, résiduel (avant la perfusion) : 15 à 20 mg/l\n- Administration discontinue, pic (30 min après la fin de la perfusion) : 40 à 50 mg/l\n- Perfusion continue, 24 h après la dose de charge : 20 à 30 mg/l\n- Si infection sévère ou germe de sensibilité diminuée : 30 à 40 mg/l\n\nTeicoplanine\n- Résiduel après la 6e dose de charge : 20 à 30 mg/l\n- Si infection sévère ou germe de sensibilité diminuée : 30 à 40 mg/l\n\nModalités pratiques\n- Vancomycine, amikacine, gentamicine : dosées par le laboratoire de biochimie (tél. 7125), 24 h/24, de préférence sur les injections du matin, sur tube sec.\n- Autres antibiotiques (teicoplanine...) : externalisés par le laboratoire de biologie (tél. 7119). Un coursier passe chaque matin vers 9 h vers l'hôpital Saint-Joseph ; les prélèvements apportés après 9 h partent par ambulancier dans la journée.\n- Résultats rendus dans les 24 h dans tous les cas.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 9 du PDF",
-    "situations": []
-  },
-  {
-    "nom": "ECBU : indications et interprétation",
-    "categorie": "Outils",
-    "generalites": "Pré-requis : bandelette urinaire (BU)\n- Chez la femme symptomatique sans immunodépression grave : pour chercher un autre diagnostic si BU négative (valeur prédictive négative > 95 % en l'absence de leucocytes et de nitrites).\n- Chez l'homme : pour conforter le diagnostic si BU positive (valeur prédictive positive > 90 % si leucocytes et/ou nitrites).\n- Cystite aiguë simple : la BU seule suffit pour le diagnostic.\n\nIndications de l'ECBU\n- Cystite aiguë à risque de complications\n- Cystites récidivantes\n- Pyélonéphrite\n- Infections urinaires masculines\n- Dépistage d'une colonisation au cours de la grossesse (à partir du 4e mois)\n- Dépistage avant une procédure urologique programmée\n\nFacteurs de risque de complications\n- Pathologie organique ou fonctionnelle de l'arbre urinaire\n- Immunodépression grave\n- Insuffisance rénale chronique sévère (clairance < 30 ml/min)\n- Âge > 75 ans, ou > 65 ans avec au moins 3 critères de fragilité de Fried\n- Sexe masculin\n- Grossesse\n- Le diabète, même insulinorequérant, n'est plus considéré comme facteur de risque.\n\nECBU de suivi\n- Cystite : si persistance des signes cliniques après 3 jours, ou récidive précoce dans les 2 semaines.\n- Pyélonéphrite : si fièvre persistante après 3 jours.\n\nContrôle après traitement seulement si\n- Infection urinaire pendant la grossesse (ECBU 8 à 10 jours après l'arrêt du traitement).\n- Pyélonéphrite aiguë sur lithiase, pour exclure une évolution vers la chronicité.\n\nSeuils d'interprétation (infection urinaire)\n- Leucocytes ≥ 10⁴/ml.\n- Germes ≥ 10³ UFC/ml pour une cystite à E. coli et S. saprophyticus, et pour tous les germes chez l'homme.\n- Germes ≥ 10⁴ UFC/ml pour Enterococcus, C. urealyticum, P. aeruginosa, S. aureus chez la femme.\n- Bactériurie asymptomatique : ne pas traiter, sauf avant chirurgie urologique programmée et grossesse à partir du 4e mois (seuil ≥ 10⁵ UFC/ml chez la femme enceinte).",
-    "source": "Guide COMAI V9 (nov. 2018), p. 10, 16 et 17 du PDF",
-    "situations": []
-  },
-  {
-    "nom": "Coproculture : indications",
-    "categorie": "Outils",
-    "generalites": "Contexte clinique\n- Diarrhée aiguë (≥ 3 selles molles ou liquides par jour) depuis plus de 24 h et moins de 14 jours.\n- Ne s'applique pas à la recherche de portage digestif asymptomatique.\n- À réaliser dans les premiers jours de la maladie et, si possible, avant toute antibiothérapie.\n- Une seule coproculture est habituellement suffisante. Le contrôle après traitement est inutile.\n\nCoproculture standard\n- Diarrhée chez un patient hospitalisé depuis moins de 72 h.\n- Recherche : Salmonella, Shigella, Campylobacter, Yersinia, E. coli entéropathogène (ECEP) chez les enfants < 2 ans.\n\nRecherche d'autres entéropathogènes (sur demande explicite)\n- Si coproculture standard négative et contexte particulier : voyage récent en pays tropical, épidémie ou TIAC, syndrome cholériforme, diarrhée hémorragique, infection par le VIH, neutropénie.\n- Comprend : E. coli producteurs de Shiga-toxines (STEC), E. coli entérohémorragiques (EHEC), Vibrio spp, Aeromonas spp, Plesiomonas spp.\n\nRecherche de Clostridioides difficile (sur demande explicite)\n- Diarrhée chez un patient hospitalisé depuis plus de 72 h,\n- avec une antibiothérapie en cours ou récente,\n- ou sous chimiothérapie.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 11 du PDF",
-    "situations": []
-  },
-  {
-    "nom": "Hémocultures : recommandations pratiques",
-    "categorie": "Outils",
-    "generalites": "Contexte : suspicion de bactériémie primaire ou secondaire à un foyer infectieux.\n\nRecommandations\n- 2 à 3 paires d'hémocultures bien remplies (10 ml de sang par flacon).\n- Prélèvement en une seule ponction, à partir d'une veine périphérique.\n- Volume total optimal : 40 à 60 ml. Le volume total de sang est le paramètre fondamental d'une hémoculture de qualité.\n- Avant toute antibiothérapie.\n\nCas particuliers\n- Endocardite : 3 paires prélevées en 3 ponctions échelonnées sur 24 h et espacées d'au moins 1 h, avant toute antibiothérapie. Si négatives : 2e série 2 à 3 jours plus tard. Si toujours négatives : chercher une endocardite à cultures négatives (fièvre Q, bartonellose, maladie de Whipple...).\n- Infection sur dispositif intravasculaire (chambre implantable, KTC) : hémocultures appariées avec différentiel de délai de positivité (2 h). 1 paire sur veine périphérique + 1 paire sur le dispositif (prélevée à ≤ 10 min d'intervalle), avec le même volume de sang dans chaque flacon (10 ml). Acheminement sans délai au laboratoire et incubation en même temps.\n- Enfant : volume de sang et nombre de flacons adaptés au poids.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 12 du PDF",
-    "situations": []
-  },
-  {
-    "nom": "Suivi des antibiotiques à usage restreint",
-    "categorie": "Outils",
-    "generalites": "Le suivi des prescriptions d'antibiotiques à usage restreint est effectué quotidiennement par un interne en pharmacie ou un pharmacien, en collaboration avec les bactériologistes et les infectiologues référents.\n\nListe des antibiotiques à usage restreint\n- Aminosides : amikacine, gentamicine, tobramycine.\n- Bêtalactamines à large spectre : céfépime, céfotaxime, ceftazidime, ceftriaxone, ertapénème, imipénème, pipéracilline + tazobactam, pipéracilline, ticarcilline, ticarcilline + acide clavulanique, témocilline.\n- Fluoroquinolones : ofloxacine, ciprofloxacine, lévofloxacine, moxifloxacine.\n- Glycopeptides : teicoplanine, vancomycine.\n- Autres : fosfomycine, acide fusidique, linézolide, rifampicine, tigécycline, daptomycine.\n\nModalités de prescription et de dispensation\n1. La plupart des antibiotiques courants sont en dotation dans les armoires PYXIS, après élaboration de protocoles avec la COMAI.\n2. Les antibiotiques à large spectre sont dispensés directement par la pharmacie, après validation pharmaceutique, pour 3 jours, en vue d'une réévaluation de la prescription. Dans certains cas, l'avis de l'équipe mobile d'infectiologie est requis.\n\nÀ retenir\n- Noter l'indication dans le dossier médical, ainsi que la durée prévue.\n- Réévaluer et tracer à H48 et à J7.",
-    "source": "Guide COMAI V9 (nov. 2018), p. 6 du PDF",
-    "situations": []
-  }
-]
+{
+  "version": 1,
+  "date": "à compléter",
+  "pathologies": [
+    {
+      "nom": "Cystite aiguë",
+      "categorie": "Urinaire",
+      "generalites": "Diagnostic : **bandelette urinaire** (leucocytes et nitrites).\nUne BU négative élimine le diagnostic avec une probabilité > 95 %.\nECBU : non indiqué pour un premier épisode de cystite simple ; indiqué en cas d'échec clinique, de rechute précoce, de cystite à risque de complications ou de prostatite.\nCystite à risque de complications : homme, femme enceinte, immunodépression sévère, insuffisance rénale chronique sévère (DFG < 30 ml/min), > 75 ans ou > 65 ans avec 3 critères de fragilité, geste favorisant, anomalie urologique. Le diabète n'est plus considéré comme facteur de risque.\nColonisation urinaire (bactériurie asymptomatique) : pas de traitement, sauf femme enceinte ou avant intervention sur les voies urinaires.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 16-17, 21 et 22 du PDF",
+      "situations": [
+        {
+          "titre": "Cystite aiguë simple (femme)",
+          "premiereIntention": "1. Fosfomycine-trométamol (MONURIL) : 3 g en dose unique\n2. Pivmécillinam (SELEXID) : 400 mg (2 cp) x 2/jour",
+          "alternative": "",
+          "duree": "Dose unique (fosfomycine) ou 5 jours (pivmécillinam)",
+          "remarques": "Pas d'antibiothérapie de 3e intention : faire un ECBU en cas de double échec ou de contre-indication à ces 2 antibiotiques."
+        },
+        {
+          "titre": "Cystite aiguë à risque de complications",
+          "premiereIntention": "Préférer un traitement différé, adapté à l'antibiogramme.\nSinon, en probabiliste :\n- Nitrofurantoïne (FURADANTINE) : 100 mg x 3/jour (si DFG > 40 ml/min)\n- ou fosfomycine-trométamol (MONURIL) : 3 doses espacées de 48 h (hors AMM)",
+          "alternative": "",
+          "duree": "7 jours (nitrofurantoïne)",
+          "remarques": "Céfixime et fluoroquinolones ne sont plus recommandés en probabiliste (impact écologique, résistances fréquentes).\nToujours adapter à l'antibiogramme dans un second temps.\nTraitement adapté à l'antibiogramme, par ordre de préférence : 1. amoxicilline 7 j ; 2. pivmécillinam 7 j ; 3. nitrofurantoïne 7 j ; 4. fosfomycine-trométamol 3 doses espacées de 48 h.\nÉviter Augmentin, céfixime, fluoroquinolones et Bactrim."
+        },
+        {
+          "titre": "Cystite gravidique (femme enceinte)",
+          "premiereIntention": "ECBU systématique, puis traitement probabiliste :\n1er choix : fosfomycine-trométamol en dose unique\n2e choix : pivmécillinam",
+          "alternative": "Adaptation à l'antibiogramme. Si une fluoroquinolone doit être utilisée, préférer la ciprofloxacine.",
+          "duree": "7 jours (sauf fosfomycine : dose unique)",
+          "remarques": "Colonisation urinaire gravidique (ECBU monomicrobien ≥ 10⁵ UFC/ml, dépistage mensuel dès le 4e mois) : traitement systématique. 1er choix amoxicilline, 2e pivmécillinam, 3e fosfomycine-trométamol dose unique, 4e selon l'impact écologique : nitrofurantoïne / Bactrim (contre-indiqué au 1er trimestre) / Augmentin / céfixime.\nECBU de contrôle 8 à 10 jours après l'arrêt du traitement."
+        }
+      ]
+    },
+    {
+      "nom": "Pyélonéphrite aiguë",
+      "categorie": "Urinaire",
+      "generalites": "Bilan : ECBU, NFS, CRP, créatininémie, glycémie, 2 hémocultures, βHCG.\nÉchographie rénale dans les 24 h si forme hyperalgique. Uroscanner si évolution défavorable à 72 h, rechute dans le mois ou signes de gravité.\nPyonéphrose (obstacle) : drainage des urines en urgence.\nHospitalisation si : signes de gravité, forme hyperalgique, vomissements, incertitude diagnostique, doute sur l'observance, grossesse, immunodépression, geste urologique < 1 mois, antibiothérapie à prescription hospitalière.\nECBU de contrôle sous traitement uniquement si évolution défavorable.\nGrossesse : hospitalisation et C3G parentérale empirique. Si fluoroquinolone, préférer la ciprofloxacine. Éviter le Bactrim.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 18-19, 21 et 23 du PDF",
+      "situations": [
+        {
+          "titre": "Pyélonéphrite simple, sans risque de complication",
+          "premiereIntention": "Fluoroquinolone : lévofloxacine 500 mg/jour",
+          "alternative": "Si prise de fluoroquinolone dans les 6 derniers mois : C3G parentérale, ceftriaxone 1 g IV ou IM, puis retour à domicile.",
+          "duree": "7 jours si fluoroquinolone ou C3G IV ; sinon 10 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Pyélonéphrite à risque de complications",
+          "premiereIntention": "C3G parentérale : céfotaxime (CLAFORAN) 1 g x 3/24 h IV",
+          "alternative": "",
+          "duree": "10 jours",
+          "remarques": "Adaptation à l'antibiogramme (spectre étroit) : amoxicilline / Augmentin / céfixime / fluoroquinolone / Bactrim."
+        },
+        {
+          "titre": "Pyélonéphrite avec signes de gravité (qSOFA ≥ 2)",
+          "premiereIntention": "C3G parentérale + aminoside :\ncéfotaxime 1 g x 3/24 h + amikacine 20 mg/kg/24 h",
+          "alternative": "Si antécédent de BLSE (colonisation, infection urinaire) dans les 6 derniers mois : Tazocilline ou méropénème + amikacine.",
+          "duree": "10 jours si évolution rapidement favorable, sinon 14 jours",
+          "remarques": "Si choc septique : critères plus larges pour couvrir les BLSE (C2G, C3G ou fluoroquinolone dans les 6 derniers mois, voyage en zone d'endémie BLSE, hébergement en long séjour)."
+        }
+      ]
+    },
+    {
+      "nom": "Érysipèle et dermohypodermites",
+      "categorie": "Peau et tissus mous",
+      "generalites": "Érysipèle : placard inflammatoire érythémateux, œdémateux, douloureux et chaud, sans nécrose (streptocoque A). Traitement médical.\nDermohypodermite nécrosante / fasciite nécrosante : zones de nécrose (taches cyaniques, froides, hypoesthésiques) + sepsis sévère. Appel immédiat du chirurgien et du réanimateur, antibiothérapie large dans l'heure.\nÀ faire : évaluer la gravité et le terrain, 2 hémocultures avant antibiothérapie, dosage des CPK, arrêt immédiat des AINS, délimiter les lésions au feutre, rechercher la porte d'entrée, vaccination antitétanique si besoin, anticoagulation préventive si alitement.\nHospitalisation si : sujet âgé ou isolé, comorbidité, sepsis sévère, lésions étendues ou rapidement extensives, suspicion de nécrose, élévation des CPK, évolution défavorable à 72 h.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 33-35 du PDF",
+      "situations": [
+        {
+          "titre": "Érysipèle (dermohypodermite aiguë typique)",
+          "premiereIntention": "Amoxicilline (CLAMOXYL) IV :\n- 1 g x 3/jour si < 70 kg\n- 2 g x 3 à 4/jour si > 70 kg\nÉventuellement per os si forme peu sévère",
+          "alternative": "Clindamycine (DALACINE) : 600 mg x 3/jour si < 70 kg, x 4/jour si > 70 kg",
+          "duree": "10 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Dermohypodermite : formes atypiques ou terrain particulier",
+          "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 3 à 6 g IV/jour\n+/- gentamicine 5 mg/kg/jour pendant 48 h si sepsis sévère",
+          "alternative": "Clindamycine : 600 mg x 3/jour si < 70 kg, x 4/jour si > 70 kg\n+/- gentamicine 5 mg/kg/jour pendant 48 h si sepsis sévère",
+          "duree": "10 jours",
+          "remarques": "Germes : staphylocoque, streptocoque, anaérobies."
+        },
+        {
+          "titre": "Dermohypodermite avec nécrose (URGENCE MÉDICO-CHIRURGICALE)",
+          "premiereIntention": "Pipéracilline-tazobactam (TAZOCILLINE) : 4 g x 3 à 4/jour\n+ amikacine (AMIKLIN) 20 mg/kg/jour pendant 48 h\n+ chirurgie",
+          "alternative": "Clindamycine : 600 mg x 4/jour\n+ ciprofloxacine (CIFLOX) : 400 mg x 3/jour\n+ amikacine 20 mg/kg/jour pendant 48 h si sepsis sévère",
+          "duree": "15 jours",
+          "remarques": "Forme nosocomiale : couvrir le SARM +/- le pyocyanique."
+        }
+      ]
+    },
+    {
+      "nom": "Pneumonie aiguë communautaire (PAC) de l'adulte",
+      "categorie": "Pulmonaire",
+      "generalites": "Antibiothérapie dès que le diagnostic est posé (dans les 4 heures).\nAppel du réanimateur si signes de gravité, pneumonie bilatérale ou hypoxémie avec PaO2 < 60 mmHg.\nBilan : NFS, CRP, créatinine, 2 hémocultures, gaz du sang selon la tolérance, radiographie thoracique face et profil. Antigènes urinaires (pneumocoque et légionelle) si signes de gravité, légionelle si forte suspicion.\nCritères de gravité : altération de la conscience ; détresse respiratoire (FR > 30/min, tirage) ; PAS < 90 mmHg ou FC > 120/min ; température > 40 °C ou < 35 °C ; inhalation sur obstacle ; cancer sous-jacent.\nHospitalisation si : critères de gravité, ou âge < 65 ans avec 2 facteurs de risque de mortalité, ou âge > 65 ans avec 1 facteur.\nDurée habituelle : 7 jours. 10 jours pour neutropéniques, pyocyanique, germes atypiques documentés, SARM.",
+      "image": "PAC.png",
+      "imagePosition": "bas",
+      "source": "Guide COMAI V9 (nov. 2018), p. 13-15 du PDF",
+      "situations": [
+        {
+          "titre": "Âge < 65 ans, sans comorbidité",
+          "premiereIntention": "Amoxicilline (CLAMOXYL) : 1 g x 3/jour per os\nSi suspicion de germe atypique : spiramycine (ROVAMYCINE) 3 M UI x 3/jour per os",
+          "alternative": "Allergie vraie : lévofloxacine (TAVANIC) 500 mg x 2/jour per os",
+          "duree": "7 jours",
+          "remarques": "Échec à 48 h : switch (amoxicilline vers spiramycine, ou inversement) ou association des 2."
+        },
+        {
+          "titre": "Âge > 65 ans et/ou comorbidités",
+          "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 1 g x 3/jour",
+          "alternative": "Allergie vraie : lévofloxacine (TAVANIC) 500 mg x 2/jour per os",
+          "duree": "7 jours",
+          "remarques": "Hospitalisation selon les critères ci-dessus."
+        },
+        {
+          "titre": "PAC avec critères de gravité",
+          "premiereIntention": "Céfotaxime (CLAFORAN) : 1 g x 3/24 h IV\n+ spiramycine (ROVAMYCINE) : 1,5 M UI x 3/24 h IV",
+          "alternative": "Allergie vraie : lévofloxacine (TAVANIC) 500 mg x 2/jour",
+          "duree": "7 jours",
+          "remarques": "Échec à 48 h : avis spécialisé pour prélèvements respiratoires."
+        },
+        {
+          "titre": "Pneumopathie d'inhalation",
+          "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 1 g x 3/jour IV ou per os\nou céfotaxime (CLAFORAN) : 1 g x 3 IV\n+ métronidazole (FLAGYL) : 500 mg x 3/24 h IV ou per os",
+          "alternative": "Allergie vraie : lévofloxacine (TAVANIC) 500 mg x 2/jour per os\n+/- métronidazole 500 mg x 3/24 h IV ou per os",
+          "duree": "7 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Légionellose confirmée",
+          "premiereIntention": "Forme non sévère : spiramycine (ROVAMYCINE) 1,5 M UI x 3 IV\nForme sévère : lévofloxacine (TAVANIC) 500 mg x 2/jour + spiramycine 1,5 M UI x 3 IV, ou rifampicine (RIFADINE) 600 mg x 2/jour si contre-indication",
+          "alternative": "",
+          "duree": "10 jours (forme non sévère) ; 21 jours (forme sévère)",
+          "remarques": ""
+        },
+        {
+          "titre": "Pneumopathie nosocomiale",
+          "premiereIntention": "Avis senior en urgence (réanimateur / infectiologue).",
+          "alternative": "",
+          "duree": "",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Infection du liquide d'ascite",
+      "categorie": "Digestif",
+      "generalites": "Définition : ≥ 250 PNN/mm³ dans le liquide d'ascite, avec ou sans germe à l'examen direct.\nPonction stérile. Envoyer 5 ml en tube sec (cytobactériologie), ensemencer un flacon d'hémoculture aérobie (10 ml), et 5 ml en tube sec en biochimie (protides).\nUrgence thérapeutique, hospitalisation.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 26 et 32 du PDF",
+      "situations": [
+        {
+          "titre": "Traitement de l'infection du liquide d'ascite",
+          "premiereIntention": "Céfotaxime (CLAFORAN) : 1 g x 3/24 h IV\nRelais par AUGMENTIN 1 g x 3/24 h per os si bonne évolution à 48 h",
+          "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/jour per os (ou IV si intolérance digestive)",
+          "duree": "5 jours",
+          "remarques": "AMINOSIDES CONTRE-INDIQUÉS EN CAS DE CIRRHOSE.\nPerfusion d'albumine 20 % : 2 flacons/jour pendant 3 jours.\nEfficacité : amélioration clinique et baisse d'au moins 50 % des PNN dans le liquide d'ascite. Ponction à 48 h non systématique (uniquement si évolution défavorable)."
+        }
+      ]
+    },
+    {
+      "nom": "Infection urinaire masculine",
+      "categorie": "Urinaire",
+      "generalites": "Formes hétérogènes, de la « cystite-like » au choc septique. Fièvre inconstante. Toucher rectal douloureux. Une bandelette négative n'élimine pas le diagnostic.\nBilan : ECBU systématique avant traitement, NFS, CRP, créatininémie, glycémie, 2 hémocultures.\nÉchographie vésico-prostatique sus-pubienne si suspicion de rétention d'urines. Rétention aiguë : drainage des urines (KT sus-pubien).\nHospitalisation : mêmes critères que la pyélonéphrite, et rétention aiguë d'urines.\nPrendre en compte les facteurs de risque de BLSE comme dans la pyélonéphrite.\nPas d'ECBU de contrôle.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 20 et 23 du PDF",
+      "situations": [
+        {
+          "titre": "Infection pauci-symptomatique",
+          "premiereIntention": "Différer le traitement et l'adapter à l'antibiogramme.",
+          "alternative": "",
+          "duree": "14 jours (fluoroquinolone, Bactrim ou bêtalactamine parentérale) ; 21 jours sinon",
+          "remarques": ""
+        },
+        {
+          "titre": "Avec fièvre ou mauvaise tolérance des signes urinaires",
+          "premiereIntention": "Idem pyélonéphrite à risque de complications sans signe de gravité : C3G parentérale (céfotaxime 1 g x 3/24 h IV).",
+          "alternative": "",
+          "duree": "14 jours (fluoroquinolone, Bactrim ou bêtalactamine parentérale) ; 21 jours si uropathie sous-jacente non corrigée ou autre antibiotique",
+          "remarques": "Relais oral : privilégier les antibiotiques à bonne diffusion prostatique, fluoroquinolones en priorité, même si des antibiotiques à spectre plus étroit sont sensibles. Alternative : Bactrim."
+        },
+        {
+          "titre": "Avec rétention d'urines ou immunodépression",
+          "premiereIntention": "C3G parentérale.",
+          "alternative": "",
+          "duree": "14 jours (fluoroquinolone, Bactrim ou bêtalactamine parentérale) ; 21 jours sinon",
+          "remarques": "Drainage des urines en cas de rétention aiguë."
+        },
+        {
+          "titre": "Avec signes de gravité",
+          "premiereIntention": "Idem pyélonéphrite avec signes de gravité : C3G + aminoside (céfotaxime 1 g x 3/24 h + amikacine 20 mg/kg/24 h).",
+          "alternative": "Si antécédent de BLSE dans les 6 derniers mois : Tazocilline ou méropénème + amikacine.",
+          "duree": "14 jours (fluoroquinolone, Bactrim ou bêtalactamine parentérale) ; 21 jours sinon",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Cholécystite aiguë",
+      "categorie": "Digestif",
+      "generalites": "Douleur de l'hypochondre droit + fièvre (inconstante) + syndrome inflammatoire (CRP toujours élevée). Bilan hépatique normal.\nDiagnostic confirmé par échographie : épaississement de la paroi vésiculaire > 3 mm, lithiase habituelle, voies biliaires non dilatées.\nConduite à tenir : hospitalisation, patient à jeun, avis du chirurgien viscéral, bilan préopératoire, 2 hémocultures, antibiothérapie IV rapide.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 24 et 31 du PDF ; tableau chirurgie viscérale (nov. 2014), p. 61",
+      "situations": [
+        {
+          "titre": "Cholécystite aiguë",
+          "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 1 g x 3/24 h IV\nou céfotaxime (CLAFORAN) : 1 g x 3/24 h IV + métronidazole (FLAGYL) : 500 mg x 3/24 h IV\n+ amikacine (AMIKLIN) 20 mg/kg/24 h sur 30 min si sepsis sévère, pendant 48 h",
+          "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/24 h per os ou IV\n+ métronidazole 500 mg x 3/24 h per os ou IV\n+ amikacine si sepsis sévère",
+          "duree": "Jusqu'à la cholécystectomie (le plus tôt possible), puis 48 h après l'opération",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Angiocholite",
+      "categorie": "Digestif",
+      "generalites": "Douleur de l'hypochondre droit + fièvre (inconstante) + ictère (inconstant) + syndrome inflammatoire. Bilan hépatique perturbé (cytolyse et/ou cholestase et/ou bilirubine conjuguée élevée). Dilatation des voies biliaires inconstante à l'échographie.\nConduite à tenir : hospitalisation, bilan préopératoire, 2 hémocultures, antibiothérapie IV rapide.\nPrise en charge spécialisée : sphinctérotomie endoscopique à discuter en urgence.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 24 et 31 du PDF ; tableau chirurgie viscérale (nov. 2014), p. 61",
+      "situations": [
+        {
+          "titre": "Angiocholite",
+          "premiereIntention": "Céfotaxime (CLAFORAN) : 1 g x 3/24 h IV\n+ métronidazole (FLAGYL) : 500 mg x 3/24 h IV\n+ amikacine 20 mg/kg/24 h si sepsis sévère, pendant 48 h",
+          "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/24 h per os ou IV\n+ métronidazole 500 mg x 3/24 h per os ou IV\n+ amikacine si sepsis sévère pendant 48 h",
+          "duree": "7 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Angiocholite sur prothèse biliaire",
+          "premiereIntention": "Pipéracilline-tazobactam (TAZOCILLINE) : 4 g x 3/jour\n+ amikacine 20 mg/kg (48 h)",
+          "alternative": "Ciprofloxacine 400 mg x 3/jour + métronidazole 500 mg x 3/jour + amikacine 20 mg/kg",
+          "duree": "7 jours",
+          "remarques": "Il s'agit de couvrir le pyocyanique."
+        }
+      ]
+    },
+    {
+      "nom": "Abcès hépatique",
+      "categorie": "Digestif",
+      "generalites": "Douleur de l'hypochondre droit + fièvre (inconstante) + douleur à l'ébranlement du foie. CRP élevée, cholestase fréquente. Diagnostic par échographie ou scanner.\nConduite à tenir : hospitalisation, bilan d'hémostase avant ponction, 2 hémocultures, sérologie amibienne si contexte évocateur.\nPonction de l'abcès avant l'antibiothérapie si possible (sauf amibiase certaine), sous contrôle radiologique. Antibiothérapie IV à débuter après la ponction, sauf si sepsis sévère.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 25 et 31 du PDF",
+      "situations": [
+        {
+          "titre": "Abcès hépatique bactérien",
+          "premiereIntention": "Céfotaxime (CLAFORAN) : 1 g x 3/24 h IV\n+ métronidazole (FLAGYL) : 500 mg x 3/24 h IV\n+ amikacine 20 mg/kg/24 h si sepsis sévère, pendant 48 h",
+          "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/24 h per os ou IV\n+ métronidazole 500 mg x 3/24 h per os ou IV\n+ amikacine si sepsis sévère pendant 48 h",
+          "duree": "3 semaines",
+          "remarques": ""
+        },
+        {
+          "titre": "Abcès amibien",
+          "premiereIntention": "Métronidazole seul.",
+          "alternative": "",
+          "duree": "10 jours",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Sigmoïdite diverticulaire",
+      "categorie": "Digestif",
+      "generalites": "Douleur de la fosse iliaque gauche + fièvre (inconstante) + syndrome inflammatoire. Diagnostic par scanner abdominal injecté. Formes compliquées : abcès péricolique ou pelvien, péritonite, fistules.\nConduite à tenir : hospitalisation jusqu'à l'avis spécialisé (gastro-entérologue ou chirurgien viscéral), patient à jeun, bilan préopératoire, 2 hémocultures, antibiothérapie IV rapide.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 25 et 32 du PDF",
+      "situations": [
+        {
+          "titre": "Sigmoïdite diverticulaire",
+          "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) : 1 g x 3/24 h IV\nou céfotaxime (CLAFORAN) : 1 g x 3/24 h IV + métronidazole (FLAGYL) : 500 mg x 3/24 h IV (surtout si forme compliquée)\n+ amikacine 20 mg/kg/24 h si sepsis sévère, pendant 48 h",
+          "alternative": "Ofloxacine (OFLOCET) : 200 mg x 2/24 h per os ou IV + métronidazole 500 mg x 3/24 h per os ou IV\nou amikacine + métronidazole",
+          "duree": "7 jours (7 à 10 jours selon la page 25 du guide)",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Diarrhée aiguë invasive",
+      "categorie": "Digestif",
+      "generalites": "Définition : plus de 3 selles liquides et/ou glairo-sanglantes par jour depuis moins de 2 semaines. Le plus souvent infectieuse.\nSigne de gravité : déshydratation (sujet âgé), troubles hémodynamiques, ballonnement important (ASP : colon > 7 cm, risque de perforation), rectorragies abondantes avec anémie aiguë.\nBilan : NFS, CRP, ionogramme, créatininémie, coproculture, 2 hémocultures si fièvre > 38,5 °C.\nTraitement symptomatique systématique : réhydratation, antispasmodiques, antiémétiques. Éviter les ralentisseurs du transit (lopéramide).\nTraitement spécifique non systématique : si immunodépression et facteur de gravité.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 11, 27 et 32 du PDF",
+      "situations": [
+        {
+          "titre": "Diarrhée invasive",
+          "premiereIntention": "Ofloxacine (OFLOCET) : 200 mg x 2/jour per os",
+          "alternative": "",
+          "duree": "5 jours",
+          "remarques": "Attention aux salmonelles résistantes aux fluoroquinolones."
+        },
+        {
+          "titre": "Forme sévère",
+          "premiereIntention": "Céfotaxime (CLAFORAN) IV et hospitalisation, en attendant l'antibiogramme. Le guide indique « 1x3g/24h » : posologie à confirmer par le référent.",
+          "alternative": "",
+          "duree": "",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Infection à Clostridioides difficile",
+      "categorie": "Digestif",
+      "generalites": "Diagnostic : test immuno-enzymatique (GDH + toxines A et B). Si résultats discordants : culture toxigénique.\nMesures associées : arrêt des antibiotiques et des IPP si possible, isolement contact (lavage des mains, désinfection à l'eau de Javel), rééquilibration hydro-électrolytique.\nFacteurs de gravité : âge > 65 ans, leucocytes > 15 G/l, albumine < 30 g/l, créatinine > 133 µmol/l, comorbidité.\nFacteurs de risque de récidive : âge > 65 ans, poursuite des antibiotiques, comorbidités, antécédent d'ICD, IPP, gravité initiale.\nRisque de rechute : 20 % dans les 2 mois après un premier épisode.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 29-30 du PDF (p. 32 : voir remarque)",
+      "situations": [
+        {
+          "titre": "1er épisode sans gravité",
+          "premiereIntention": "Métronidazole (FLAGYL) : 500 mg x 3/jour per os",
+          "alternative": "Fidaxomicine : 200 mg x 2/jour per os, à privilégier si risque élevé de récidive (≥ 2 facteurs de risque de récidive).",
+          "duree": "10 jours",
+          "remarques": "Facteurs de risque de récidive retenus : poursuite des antibiotiques, poursuite des IPP, comorbidité."
+        },
+        {
+          "titre": "Forme sévère",
+          "premiereIntention": "Vancomycine : 125 mg x 4/jour per os",
+          "alternative": "Fidaxomicine : 200 mg x 2/jour per os si risque élevé de récidive (≥ 1 facteur de risque).\nSi voie orale impossible : Flagyl 500 mg x 3/24 h IV + vancomycine par sonde nasogastrique, ou tigécycline 50 mg/12 h IV.",
+          "duree": "10 jours",
+          "remarques": "Incohérence dans le guide : la page 32 indique vancomycine 250 mg x 4/jour per os pour la colite pseudomembraneuse, contre 125 mg x 4/jour page 30. À faire trancher par le référent."
+        },
+        {
+          "titre": "1re récidive (avec ou sans gravité)",
+          "premiereIntention": "Fidaxomicine : 200 mg x 2/jour per os si résultat prouvé.",
+          "alternative": "Si tests discordants : vancomycine 125 mg x 4/jour per os en attendant la culture.",
+          "duree": "10 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Récidives multiples",
+          "premiereIntention": "Avis spécialisé (équipe mobile et gastro-entérologues).",
+          "alternative": "La transplantation fécale peut être une alternative.",
+          "duree": "",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Méningites bactériennes",
+      "categorie": "Neurologique",
+      "generalites": "Définition : > 5 éléments blancs/mm³ dans le LCS. Antibiothérapie = urgence thérapeutique : le pronostic dépend de la précocité du traitement.\nPrélever 5 tubes de LCR (2 cytobactériologie, 1 biochimie + lactates, 2 sérothèque). Glycémie veineuse au moment de la PL, 2 hémocultures avant antibiotiques, procalcitonine.\nScanner avant PL uniquement si : trouble de la vigilance (Glasgow ≤ 11), signes neurologiques focaux, crise d'épilepsie. Le scanner peut différer la PL, jamais l'antibiothérapie.\nAntibiothérapie AVANT la PL si : purpura fulminans, prise en charge hospitalière impossible dans les 90 min, contre-indication à la PL (trouble de l'hémostase, anticoagulant efficace, risque d'engagement). Dans ce cas : céfotaxime (CLAFORAN) 2 g IVL et avis du réanimateur.\nOrientation bactérienne : LCR trouble, > 100 éléments/mm³ à prédominance de PNN, protéinorachie > 0,4 g/l, glycorachie < 40 % de la glycémie, lactates ≥ 3,2 mmol/l. Méningite bactérienne très peu probable si lactates LCR < 3,2 mmol/l et procalcitonine < 0,5. Un examen direct négatif n'élimine pas le diagnostic.\nPenser à la listériose si : immunodépression, corticothérapie au long cours, grossesse, âge > 50 ans, atteinte des nerfs crâniens, LCR panaché.\nMéningo-encéphalite herpétique (encéphalite + LCR clair lymphocytaire sans hypoglycorachie) : aciclovir (ZOVIRAX) IV 10 mg/kg/8 h en urgence.\nMéningite tuberculeuse suspectée (lymphocytaire, hypoglycorachie, hyperprotéinorachie, troubles de conscience) : avis spécialisé.\nCorticothérapie associée si méningocoque ou pneumocoque documenté, ou méningite bactérienne présumée traitée en probabiliste : dexaméthasone 10 mg IV toutes les 6 h pendant 4 jours, avant ou avec la 1re dose d'antibiotique.\nRéanimation si : Glasgow ≤ 10, purpura extensif, instabilité hémodynamique, signes focaux, état de mal convulsif.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 39-42 et 38 du PDF",
+      "situations": [
+        {
+          "titre": "Examen direct positif : cocci Gram + (pneumocoque)",
+          "premiereIntention": "Céfotaxime (CLAFORAN) : 300 mg/kg/jour IV en 6 perfusions, ou en continu après dose de charge de 50 mg/kg sur 1 h",
+          "alternative": "Allergie aux bêtalactamines : vancomycine + fosfomycine",
+          "duree": "10 jours",
+          "remarques": "La perfusion continue et la dose de charge doivent être démarrées en même temps."
+        },
+        {
+          "titre": "Examen direct positif : cocci Gram - (méningocoque)",
+          "premiereIntention": "Céfotaxime (CLAFORAN) : 200 mg/kg/jour IV en 6 perfusions, ou en continu après dose de charge de 50 mg/kg sur 1 h",
+          "alternative": "Allergie aux bêtalactamines : lévofloxacine",
+          "duree": "7 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Examen direct positif : bacille Gram + (listériose)",
+          "premiereIntention": "Amoxicilline (CLAMOXYL) : 200 mg/kg/jour IV en 6 perfusions, ou en continu\n+ gentamicine (GENTALLINE) : 5 mg/kg/jour en perfusion de 30 min, 1 fois/24 h",
+          "alternative": "Allergie aux bêtalactamines : Bactrim",
+          "duree": "Amoxicilline 21 jours ; gentamicine 5 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Examen direct positif : bacilles Gram - (Haemophilus, E. coli)",
+          "premiereIntention": "Céfotaxime (CLAFORAN) : 200 mg/kg/jour IV en 6 perfusions, ou en continu après dose de charge de 50 mg/kg sur 1 h",
+          "alternative": "Allergie aux bêtalactamines : lévofloxacine",
+          "duree": "21 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Examen direct négatif, sans argument pour une listériose",
+          "premiereIntention": "Céfotaxime (CLAFORAN) : 300 mg/kg/jour IV en 6 perfusions, ou en continu après dose de charge de 50 mg/kg sur 1 h",
+          "alternative": "",
+          "duree": "Selon le germe identifié",
+          "remarques": "Le guide ne précise pas de durée dans ce cas."
+        },
+        {
+          "titre": "Examen direct négatif, avec arguments pour une listériose",
+          "premiereIntention": "Céfotaxime : 300 mg/kg/jour IV (comme ci-dessus)\n+ amoxicilline (CLAMOXYL) : 200 mg/kg/jour IV en 6 perfusions, ou en continu\n+ gentamicine : 5 mg/kg/jour en perfusion de 30 min, 1 fois/24 h",
+          "alternative": "",
+          "duree": "Selon le germe identifié",
+          "remarques": "Incohérence dans le guide : le tableau du choc septique (p. 38) indique 4 injections par jour, le tableau des méningites (p. 42) indique 6 perfusions. À faire trancher par le référent."
+        }
+      ]
+    },
+    {
+      "nom": "Prophylaxie autour d'un cas de méningocoque",
+      "categorie": "Neurologique",
+      "generalites": "But : éradiquer le portage de la souche virulente chez les sujets contacts, quel que soit leur statut vaccinal.\nSujet contact : personne exposée directement aux sécrétions rhino-pharyngées du cas dans les 10 jours précédant son hospitalisation (même toit ; sinon contact face à face à moins d'1 m, durée suffisante, ou bouche à bouche).\nSoignants concernés uniquement s'ils ont pratiqué sans masque chirurgical : intubation, examen ORL approfondi, prélèvement de gorge, aspiration, bronchoscopie, kinésithérapie respiratoire. Les autres personnels ne sont pas concernés.\nÀ réaliser au plus vite, si possible dans les 24 à 48 h après le diagnostic. Plus d'intérêt au-delà de 10 jours après le dernier contact.\nLe médecin hospitalier identifie les contacts familiaux, avec l'ARS. L'ARS identifie les contacts extra-familiaux.\nVaccination des contacts si sérogroupe A, C, Y ou W135 : au plus vite, dans les 10 jours après le début de l'hospitalisation du malade, avec les autorités sanitaires (ARS).",
+      "source": "Guide COMAI V9 (nov. 2018), p. 43-44 du PDF",
+      "situations": [
+        {
+          "titre": "Antibioprophylaxie de 1re intention",
+          "premiereIntention": "Rifampicine per os :\n- Adulte : 600 mg x 2/jour\n- Enfant : 10 mg/kg x 2/jour sans dépasser la dose adulte\n- Nouveau-né < 1 mois : 5 mg/kg x 2/jour",
+          "alternative": "Si contre-indication ou résistance :\n- Ciprofloxacine per os : 500 mg en dose unique\n- Ceftriaxone parentérale : adulte 250 mg, enfant 125 mg, en dose unique",
+          "duree": "2 jours (rifampicine)",
+          "remarques": "Rifampicine : à jeun ; colore urines et larmes en orange. Interaction avec la pilule : ajouter une contraception mécanique pendant le traitement et la semaine suivante. Grossesse : possible ; si prise dans les 3-4 jours avant l'accouchement, vitamine K1 0,5 à 1 mg IM ou IV lente au nouveau-né dès la naissance."
+        }
+      ]
+    },
+    {
+      "nom": "Choc septique et syndrome septique grave",
+      "categorie": "Sepsis",
+      "generalites": "URGENCE VITALE. Prévenir le médecin senior et appeler rapidement le réanimateur.\nSyndrome septique grave : dysfonction d'organe (PAS < 90 ou PAM < 65 mmHg, lactates > 2, PaO2 < 60 mmHg, confusion/Glasgow < 14, oligurie, créatinine > 177 µmol/l, plaquettes < 100 000, TP < 50 %, bilirubine > 34 µmol/l).\nChoc septique : persistance ou apparition malgré le remplissage d'une hypotension (PAS < 90 ou PAM < 65) ou de signes d'hypoperfusion (lactates > 4, oligurie).\nConduite à tenir : 2 voies veineuses, remplissage par bolus de colloïdes (500 ml/15 min) ou sérum physiologique, hémocultures, ECBU, prélèvements orientés, NFS, CRP, lactates, gaz du sang, créatinine, bilan hépatique, hémostase. Avis chirurgical si nécessaire. Transfert en réanimation si échec du remplissage au-delà de 60 min.\nAntibiothérapie probabiliste à démarrer dans les 3 heures, doses maximales, voie parentérale, dose de charge selon l'antibiotique. Le choix dépend de : communautaire ou associé aux soins, foyer présumé, antibiotiques récents, allergie, colonisation par bactérie multirésistante.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 36-38 du PDF",
+      "situations": [
+        {
+          "titre": "Pas de porte d'entrée évidente",
+          "premiereIntention": "Céfotaxime (CLAFORAN) 1 g x 3/24 h IV\n+ amikacine (AMIKLIN) 20 mg/kg/24 h\n+ métronidazole (FLAGYL) 500 mg x 3/24 h",
+          "alternative": "Allergie aux bêtalactamines : aztréonam (AZACTAM) 2 g x 3 à 4/24 h + vancomycine + amikacine + métronidazole",
+          "duree": "",
+          "remarques": ""
+        },
+        {
+          "titre": "Foyer cutané",
+          "premiereIntention": "Amoxicilline-acide clavulanique (AUGMENTIN) 3 à 6 g IV/24 h en 3 à 6 injections\n+ gentamicine 7 mg/kg/24 h",
+          "alternative": "Allergie aux bêtalactamines : vancomycine + gentamicine",
+          "duree": "",
+          "remarques": "Voir la fiche dermohypodermites. Dose de gentamicine : 7 mg/kg ici, 5 mg/kg dans la fiche dermohypodermites : à clarifier avec le référent."
+        },
+        {
+          "titre": "Foyer digestif",
+          "premiereIntention": "Céfotaxime (CLAFORAN) 1 g x 3/24 h IV\n+ métronidazole (FLAGYL) 500 mg x 3/24 h",
+          "alternative": "Allergie aux bêtalactamines : aztréonam + métronidazole",
+          "duree": "",
+          "remarques": "Voir les fiches infections digestives."
+        },
+        {
+          "titre": "Foyer urinaire",
+          "premiereIntention": "Céfotaxime (CLAFORAN) 1 g x 3/24 h IV\n+ amikacine 20 mg/kg/24 h",
+          "alternative": "Allergie aux bêtalactamines : aztréonam + amikacine",
+          "duree": "",
+          "remarques": "Voir la fiche pyélonéphrite (critères élargis de couverture des BLSE)."
+        },
+        {
+          "titre": "Foyer pulmonaire",
+          "premiereIntention": "Céfotaxime (CLAFORAN) 1 g x 3/24 h IV\n+ macrolide : spiramycine (ROVAMYCINE) 1,5 M UI x 3 IV/24 h\nSi suspicion de légionellose : céfotaxime 1 g x 3/24 h IV + lévofloxacine (TAVANIC) 500 mg x 2/24 h",
+          "alternative": "Allergie aux bêtalactamines : lévofloxacine (TAVANIC) 500 mg x 2/24 h",
+          "duree": "",
+          "remarques": "Voir la fiche pneumonie."
+        },
+        {
+          "titre": "Foyer méningé",
+          "premiereIntention": "Voir la fiche méningites bactériennes (selon l'examen direct du LCR).",
+          "alternative": "",
+          "duree": "",
+          "remarques": "Penser à la listériose : rhombencéphalite, LCR panaché ou lymphocytaire, immunodépression, grossesse."
+        }
+      ]
+    },
+    {
+      "nom": "Neutropénie fébrile",
+      "categorie": "Hématologie-oncologie",
+      "generalites": "Définition : PNN < 0,5 G/l (ou attendus comme tels dans les 48 h) + fièvre > 38,3 °C en une prise ou ≥ 38 °C en 2 prises à 8 h d'intervalle. Risque plus élevé si PNN < 0,2 G/l et/ou neutropénie > 7 jours.\nBilan : examen clinique complet (KT, chambre implantable, bouche, périnée), 2 paires d'hémocultures périphériques à 1 h d'intervalle (± 1 paire sur KTC/CAV), ECBU, prélèvements des portes d'entrée, radio thoracique, NFS, CRP, ionogramme, bilan hépatique, glycémie. Si gravité : gaz du sang, lactates, LDH, hémostase, groupe, RAI.\nBas risque : durée < 7 j, sans gravité, sans comorbidité ni mucite, tumeurs solides, agranulocytose médicamenteuse.\nHaut risque : durée > 7 j, ou gravité, ou comorbidité (âge > 60 ans, diabète, insuffisance respiratoire, cardiaque ou rénale) ou mucite, hémopathies malignes.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 45-48 du PDF",
+      "situations": [
+        {
+          "titre": "Haut risque : URGENCE THÉRAPEUTIQUE (hospitalisation, isolement protecteur, antibiothérapie IV)",
+          "premiereIntention": "Pipéracilline-tazobactam : 4 g x 3/jour IV (x 4 si suspicion de pyocyanique)\n+ amikacine 20 mg/kg/jour en 1 injection pendant 48 h si choc septique, sepsis sévère ou colonisation préalable à P. aeruginosa\n+ vancomycine 15 mg/kg en dose de charge sur 1 h, puis 30 mg/kg/jour en continu, si suspicion d'infection du KTC, colonisation ou infection à SARM, infection de la peau et des tissus mous, mucite sévère, hypoperfusion/choc, ou hémoculture positive à Gram +",
+          "alternative": "Allergie grave aux bêtalactamines : ciprofloxacine 400 mg x 3/jour IV + amikacine 20 mg/kg/jour pendant 48 h + vancomycine (charge 15 mg/kg sur 1 h puis 30 mg/kg/jour en IVSE, avec dosage)",
+          "duree": "Infection non documentée et apyrexie : au moins toute la durée de la neutropénie. Infection documentée : durée habituelle de l'infection.",
+          "remarques": "Réévaluation à 72 h.\nInfection documentée : adapter à l'antibiogramme.\nFièvre persistante sans documentation : rechercher une infection fongique invasive ou virale (prélèvements, sérologies, antigénémie aspergillaire, TDM thorax) et une cause non infectieuse ; avis pour traitement antifongique et/ou antiviral.\nVoir les fiches dosages (aminosides, glycopeptides)."
+        },
+        {
+          "titre": "Bas risque",
+          "premiereIntention": "Voie orale envisageable (conditions ci-dessous) :\nciprofloxacine 750 mg x 2/jour + amoxicilline-acide clavulanique 1 g x 3/jour",
+          "alternative": "Allergie grave aux bêtalactamines : ciprofloxacine 400 mg x 3/jour IV + amikacine 20 mg/kg/jour pendant 48 h + vancomycine (charge 15 mg/kg sur 1 h puis 30 mg/kg/jour en IVSE, avec dosage)",
+          "duree": "",
+          "remarques": "Voie orale seulement si : pas de trouble digestif ni mucite, bonne compréhension du patient, conditions socio-psychologiques adéquates, bonne coopération avec le médecin traitant et les soins à domicile, trajet domicile-hôpital < 2 h, contact téléphonique possible 24 h/24.\nAvis spécialisé (cancérologue, infectiologue) avant tout retour à domicile. Isolement protecteur tant que le patient est à l'hôpital."
+        }
+      ]
+    },
+    {
+      "nom": "Infection de chambre implantable",
+      "categorie": "Hématologie-oncologie",
+      "generalites": "Colonisation : 2 hémocultures sur KT positives au même germe, sans signe général ni local, sans hémoculture périphérique positive.\nBactériémie liée au KT : temps différentiel de pousse (KT/périphérie) ≥ 2 h, pousse plus précoce sur le KT, hémocultures prélevées en même temps avec le même volume (> 10 ml/flacon). Culture de KT positive si ≥ 10³ UFC/ml. Se méfier d'une seule hémoculture positive sans signe clinique (contamination possible).\nGermes : staphylocoques à coagulase négative (S. epidermidis +++), entérobactéries, S. aureus, P. aeruginosa, levures.\nAblation systématique si : signes locaux (tunnellite, infection de loge), complications (sepsis sévère, choc, thrombophlébite septique, endocardite, ostéomyélite), germe S. aureus / P. aeruginosa / Candida, échec du traitement conservateur (hémoculture positive à H72, fièvre > 48 h).\nSans indication d'ablation : traitement conservateur = antibiothérapie systémique + verrou antibiotique.\nBactériémie à S. aureus liée au KT : 23 % d'endocardites. Hémoculture périphérique systématique à H72, ETT systématique entre J5 et J7, ETO si fièvre persistante > 48 h, hémoculture H72 positive, signes d'endocardite ou ETT douteuse. Écho-doppler de la veine du KT si signes locaux ou évolution défavorable.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 49-52 du PDF",
+      "situations": [
+        {
+          "titre": "Antibiothérapie probabiliste : neutropénie, sepsis sévère, KT fémoral ou autre foyer à BGN",
+          "premiereIntention": "Vancomycine (dose de charge puis IVSE)\n+ Tazocilline 4 g x 3 à 4/24 h (imipénème ou ertapénème si colonisation BLSE)\n+ amikacine 20 mg/kg/24 h (si sepsis sévère ou colonisation BLSE)",
+          "alternative": "",
+          "duree": "14 jours",
+          "remarques": "Antibiothérapie initiale IV sur veine périphérique, chambre non utilisée. Le guide note « VANCO 2 mg/h après dose de charge » : posologie à vérifier par le référent."
+        },
+        {
+          "titre": "Antibiothérapie probabiliste : aucun de ces facteurs",
+          "premiereIntention": "Vancomycine\n+ gentamicine 5 mg/kg/24 h pendant 48 h",
+          "alternative": "",
+          "duree": "14 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Adaptation au germe",
+          "premiereIntention": "Cocci Gram + : glycopeptide\nBGN : Tazocilline + amikacine\nLevures : caspofungine\nPuis selon l'antibiogramme.",
+          "alternative": "",
+          "duree": "Staphylocoque à coagulase négative : 7 jours si ablation. Infection de loge sans bactériémie : 7 jours. S. aureus : 14 jours si chambre enlevée, sans endocardite, thrombophlébite ni localisation secondaire ; sinon 4 semaines.",
+          "remarques": ""
+        },
+        {
+          "titre": "Verrou local d'antibiotique (traitement conservateur)",
+          "premiereIntention": "SCN : vancomycine, 10 jours\nBGN : amikacine, 14 jours\nVolume 3 ml à 5 mg/ml, laissé 24 h (au moins 12 h de contact), renouvelé toutes les 24 h.",
+          "alternative": "",
+          "duree": "10 à 14 jours",
+          "remarques": "Chambre non utilisée entre les verrous. Avant chaque verrou : réaspirer le précédent (5 ml, jeté), rincer avec 7 ml de sérum physiologique, injecter 3 ml de sérum physiologique puis 3 ml de la solution antibiotique. Ne pas rincer ni héparine après. Aiguille de Huber changée au 1er verrou puis laissée 7 jours, pansement toutes les 72 h. Hémoculture sur KT le jour de la fin du traitement.\nPréparation vancomycine : 125 mg dans 10 ml d'EPPI, compléter à 25 ml avec du sérum physiologique (5 mg/ml). Préparation amikacine : 50 mg (1 ml) dans 9 ml de sérum physiologique (5 mg/ml)."
+        }
+      ]
+    },
+    {
+      "nom": "Infection du pied diabétique",
+      "categorie": "Peau et tissus mous",
+      "generalites": "Grader la lésion : stade 1 pas d'infection ; stade 2 dermohypodermite non extensive (signes inflammatoires < 2 cm) ; stade 3 dermohypodermite extensive (> 2 cm), sans ou avec nécrose ; stade 4 signes systémiques.\nHospitaliser en diabétologie les stades 2, 3 et 4. Stade 1 : avis diabétologue systématique avant sortie.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 34 du PDF",
+      "situations": [
+        {
+          "titre": "Stade 1 : pas d'infection",
+          "premiereIntention": "Pas d'antibiothérapie.",
+          "alternative": "",
+          "duree": "",
+          "remarques": "Avis du diabétologue avant la sortie."
+        },
+        {
+          "titre": "Stade 2",
+          "premiereIntention": "Pas d'antibiothérapie en urgence ; effectuer des prélèvements avant.",
+          "alternative": "",
+          "duree": "",
+          "remarques": ""
+        },
+        {
+          "titre": "Stades 3 et 4",
+          "premiereIntention": "Antibiothérapie systématique, probabiliste, après 2 séries d'hémocultures et, si possible, prélèvement local par curetage-écouvillonnage de la plaie. Le choix dépend de l'aspect local des lésions.",
+          "alternative": "",
+          "duree": "",
+          "remarques": "Le guide renvoie à un tableau (« cf tableau ») qui ne figure pas dans le PDF fourni : aucune molécule ni posologie n'est donc indiquée ici. À compléter avec le référent."
+        }
+      ]
+    },
+    {
+      "nom": "Accès palustre de l'adulte",
+      "categorie": "Parasitologie",
+      "generalites": "Signes de gravité cliniques : défaillance neurologique (prostration, confusion, Glasgow < 11, convulsions), détresse respiratoire (FR > 30/min, SaO2 < 92 %), défaillance circulatoire (PAS < 80 mmHg), saignements, ictère, hémoglobinurie macroscopique.\nSignes de gravité biologiques : Hb < 7 g/dl, insuffisance rénale sévère (créatinine > 265 µmol/l), hypoglycémie (< 2,2 mmol/l), lactates > 2 mmol/l, acidose (pH < 7,35 ou bicarbonates < 15), parasitémie ≥ 4 %, bilirubine > 50 µmol/l, hypoxie < 60 mmHg.\nTraitement ambulatoire possible seulement si : absence de signe de gravité, pas d'échec d'un 1er traitement, pas de facteur de risque (sujet âgé, cardiopathie, splénectomie), pas de grossesse, bonne observance garantie, délivrance immédiate du traitement par la pharmacie, patient entouré, pas de vomissements, parasitémie < 2 %, plaquettes > 50 000/mm³, Hb > 10 g/dl, créatinine < 150 µmol/l, suivi possible à J3, J7 et J28. Après une 1re prise sans vomissement dans les 2 h.\nSuivi : frottis-goutte épaisse à J3, J7 et J28 ; NFS à J7, J14, J21 et J28 si accès grave (hémolyse retardée avec les dérivés de l'artémisinine).",
+      "source": "Guide COMAI V9 (nov. 2018), p. 53 du PDF (mise en page en tableau difficile à lire : à relire sur le document source)",
+      "situations": [
+        {
+          "titre": "P. falciparum sans signe de gravité",
+          "premiereIntention": "1re intention : ACT = EURARTESIM, à jeun avec de l'eau, 1 prise par 24 h pendant 3 jours (ECG avant traitement).\nAdulte < 75 kg : 3 cp ; > 75 kg : 4 cp (< 36 kg et enfant > 5 kg : voir Vidal).",
+          "alternative": "2e intention : atovaquone-proguanil (MALARONE) : 4 cp en une prise toutes les 24 h pendant 3 jours, au milieu d'un repas riche en graisses. Enfant > 5 kg et adulte ; autorisé pendant la grossesse si nécessaire.",
+          "duree": "3 jours",
+          "remarques": "Contre-indications d'Eurartesim : grossesse, allongement du QT. Si vomissements ou critères non remplis : hospitalisation, quinine IV puis relais per os par ACT dès que le patient ne vomit plus."
+        },
+        {
+          "titre": "P. vivax, P. ovale, P. malariae",
+          "premiereIntention": "Chloroquine (NIVAQUINE) : 25 mg/kg sur 3 jours\nou ACT + primaquine",
+          "alternative": "",
+          "duree": "3 jours (chloroquine)",
+          "remarques": ""
+        },
+        {
+          "titre": "Accès grave (au moins 1 signe de gravité)",
+          "premiereIntention": "Appel immédiat du réanimateur de garde. Hospitalisation en réanimation ou unité de surveillance spécialisée.\nArtésunate IV (MALACEF) : 2,4 mg/kg à H0, H12, H24, H48, H72, puis 1 fois/24 h (au moins les 3 premières doses).\nRelais per os dès amélioration par ACT (traitement complet).",
+          "alternative": "",
+          "duree": "7 jours",
+          "remarques": "ATU nominative à validation rétrospective."
+        }
+      ]
+    },
+    {
+      "nom": "Tuberculose",
+      "categorie": "Pulmonaire",
+      "generalites": "Démarrer le traitement est rarement une urgence. Sérologie VIH systématique. Déclaration obligatoire à l'ARS, qui préviendra le CLAT. Prise en charge à 100 %.\nDocumenter la souche (résistances possibles). Isolement respiratoire pour les formes pulmonaires (masque FFP2 soignants, masque chirurgical patient).\n\n[[image]]\n\nBilan initial : examen clinique complet, poids, NFS, ionogramme, créatinine, ASAT/ALAT, acide urique, ECG, radiographie thoracique, IDR à la tuberculine (à préférer au Quantiféron ; à éviter si tuberculose certaine). BK crachats 3 jours de suite (ou tubages gastriques), BK urines si leucocyturie, prélèvements spécifiques selon la localisation (préciser « recherche de mycobactéries » au laboratoire).\nSurveillance : examen clinique et poids 1x/mois, observance, fond d'œil/champ visuel/vision des couleurs (risque de névrite optique sous éthambutol), NFS et ASAT/ALAT à J3/J7, J14, J30 puis tous les mois. L'augmentation de l'acide urique est normale sous traitement (ne pas traiter si asymptomatique). Récupérer l'antibiogramme.\nCorticothérapie (0,5 à 1 mg/kg) si atteinte neuro-méningée, péricardique, ou miliaire hypoxémique avec détresse respiratoire.\nPenser à déparasiter les patients à risque par Stromectol.",
+      "image": "tuberculose_masque.png",
+      "imagePosition": "milieu",
+      "source": "Guide COMAI V9 (nov. 2018), p. 54-55 du PDF",
+      "situations": [
+        {
+          "titre": "Traitement standard",
+          "premiereIntention": "Quadrithérapie pendant 2 mois (PERI), puis bithérapie (RI) pendant 4 mois :\n- Isoniazide : 5 mg/kg\n- Rifampicine : 10 mg/kg\n- Pyrazinamide : 30 mg/kg (Pirilène : 2 g maximum)\n- Éthambutol : 20 mg/kg",
+          "alternative": "",
+          "duree": "6 mois (2 mois + 4 mois)",
+          "remarques": "Rifater (P+R+I) et Rifinah (R+I) : intéressants pour l'observance. Adapter les doses à la fonction rénale. Isoniazide et rifampicine à jeun.\nRifampicine : nombreuses interactions (contraception œstroprogestative, immunosuppresseurs, AVK, inhibiteurs de protéase). Colore les urines et les larmes en orange (lentilles)."
+        },
+        {
+          "titre": "Tuberculose neuro-méningée, osseuse ou résistante",
+          "premiereIntention": "Durée prolongée : avis spécialisé.",
+          "alternative": "",
+          "duree": "Au moins 9 mois en cas de résistance",
+          "remarques": "En cas de résistance : avis spécialisé, ne pas hésiter à appeler le CNR de la Pitié-Salpêtrière."
+        }
+      ]
+    },
+    {
+      "nom": "Infections sexuellement transmissibles (IST)",
+      "categorie": "Gynécologie et IST",
+      "generalites": "Recommandations 2016 de la SFD, telles que reprises dans le guide.\nGonococcie : le céfixime ne doit plus être utilisé (résistances). Toujours associer un traitement actif sur Chlamydia.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 56 du PDF",
+      "situations": [
+        {
+          "titre": "Gonococcie génitale non compliquée",
+          "premiereIntention": "Ceftriaxone : 500 mg IM en dose unique (recommandée en particulier pour les formes pharyngées)\n+ traitement actif sur Chlamydia",
+          "alternative": "Allergie aux bêtalactamines (alternatives bien moins efficaces) :\n- azithromycine 2 g PO (intolérances, résistance)\n- gentamicine 240 mg IM en dose unique (diffusion pharyngée moyenne)\n- ciprofloxacine 500 mg PO en dose unique (résistances ~ 50 %)",
+          "duree": "Dose unique",
+          "remarques": "Contrôle de l'éradication à J7 et adaptation à l'antibiogramme si nécessaire."
+        },
+        {
+          "titre": "Chlamydia trachomatis",
+          "premiereIntention": "Doxycycline PO : 100 mg x 2/jour\nou azithromycine PO : 1 g en dose unique",
+          "alternative": "En cas d'échec : érythromycine PO 500 mg x 2/jour ou ofloxacine PO 200 mg x 2/jour",
+          "duree": "7 jours (doxycycline, et alternatives)",
+          "remarques": ""
+        },
+        {
+          "titre": "Mycoplasma genitalium",
+          "premiereIntention": "Azithromycine PO : 500 mg à J1, puis 250 mg/jour de J2 à J5\nou josamycine PO : 1 g x 2/jour",
+          "alternative": "En cas d'échec et d'infection confirmée : moxifloxacine PO 400 mg/jour, à discuter",
+          "duree": "Azithromycine 5 jours ; josamycine 14 jours ; moxifloxacine 10 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Syphilis précoce (< 1 an depuis le chancre)",
+          "premiereIntention": "Benzathine benzylpénicilline : 2,4 MU en dose unique",
+          "alternative": "Allergie aux bêtalactamines : doxycycline PO 100 mg x 2/jour pendant 14 jours\nAllergie aux bêtalactamines et grossesse : désensibilisation à la pénicilline",
+          "duree": "Dose unique",
+          "remarques": ""
+        },
+        {
+          "titre": "Syphilis tardive",
+          "premiereIntention": "Benzathine benzylpénicilline IM : 2,4 MU par semaine",
+          "alternative": "",
+          "duree": "3 semaines",
+          "remarques": ""
+        },
+        {
+          "titre": "Syphilis neurologique",
+          "premiereIntention": "Pénicilline G IV : 20 MU/jour",
+          "alternative": "Allergie aux bêtalactamines : désensibilisation à la pénicilline",
+          "duree": "10 à 15 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Chancre mou (Haemophilus ducreyi)",
+          "premiereIntention": "Azithromycine PO : 1 g en dose unique\nou ceftriaxone IM : 250 mg en dose unique (en France, le 1er conditionnement est de 500 mg)",
+          "alternative": "Ciprofloxacine PO 500 mg x 2/jour pendant 3 jours\nou érythromycine PO 1 g x 2/jour pendant 7 jours",
+          "duree": "Dose unique (azithromycine, ceftriaxone)",
+          "remarques": ""
+        },
+        {
+          "titre": "Lymphogranulomatose vénérienne (maladie de Nicolas-Favre)",
+          "premiereIntention": "Doxycycline PO : 100 mg x 2/jour",
+          "alternative": "Érythromycine PO : 500 mg x 4/jour",
+          "duree": "21 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Donovanose",
+          "premiereIntention": "Azithromycine PO : 1 g par semaine\nou érythromycine PO : 1 g x 2/jour",
+          "alternative": "Ofloxacine PO 200 mg x 2/jour ou ciprofloxacine PO 500 mg x 2/jour",
+          "duree": "21 jours",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Infections génitales hautes (IGH)",
+      "categorie": "Gynécologie et IST",
+      "generalites": "Salpingites, endométrites, abcès tubo-ovariens, pelvipéritonites d'origine génitale. Asymptomatiques dans 70 à 75 % des cas.\nCritères majeurs : douleurs pelviennes spontanées ET douleur annexielle provoquée et/ou à la mobilisation utérine.\nExamens : prélèvements cervico-vaginaux (2 écouvillons cul-de-sac vaginal, 2 endocol, PCR Chlamydia/Mycoplasma genitalium/gonocoque, culture gonocoque), ablation et envoi du DIU, NFS, CRP, βHCG, 2 hémocultures si T° > 38,4 °C ou frissons, échographie pelvienne systématique. Si diagnostic confirmé : sérologies VIH, VHB, VHC, TPHA, VDRL.\nFormes compliquées : abcès tubo-ovarien, pelvipéritonite, péri-hépatite, sepsis sévère ou choc, formes récidivantes.\nHospitalisation si : forme compliquée, troubles digestifs, impossibilité ou échec du traitement ambulatoire, incertitude diagnostique, adolescente, immunodépression.\nTriple antibiothérapie à débuter après les prélèvements, active sur Chlamydia, gonocoque, mycoplasmes, streptocoques, entérobactéries et anaérobies. À adapter à 48-72 h.\nChirurgie si abcès tubo-ovarien (drainage sous cœlioscopie ou scanner, surtout si collection > 3 cm) ou forme grave d'emblée.\nMesures associées : repos, antalgiques (pas d'AINS), anticoagulation préventive si abcès pelvien, contraception œstroprogestative en l'absence de contre-indication.\nDoxycycline contre-indiquée si grossesse ou allaitement.\nDépistage et traitement systématique du ou des partenaires : traitement monodose azithromycine 1 g per os + ceftriaxone 1 g IM (ou IV) ; PCR Chlamydia et gonocoque sur 1er jet d'urines, sérologies VIH, VHB, VHC.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 57-59 du PDF",
+      "situations": [
+        {
+          "titre": "IGH non compliquée (traitement ambulatoire, voie orale)",
+          "premiereIntention": "Ceftriaxone 1 g IV ou IM en dose unique\n+ métronidazole 500 mg x 2/jour per os\n+ doxycycline 100 mg x 2/jour per os",
+          "alternative": "Allergie à la pénicilline : ciprofloxacine 500 mg en dose unique + métronidazole 500 mg x 2/jour per os + doxycycline 100 mg x 2/jour per os",
+          "duree": "14 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "IGH compliquée (hospitalisation, antibiothérapie IV, drainage des abcès +/-)",
+          "premiereIntention": "Céfotaxime 1 g x 3/jour IV\n+ métronidazole 500 mg x 3/jour IV puis per os\n+ doxycycline 100 mg x 2/jour per os",
+          "alternative": "Allergie à la pénicilline : lévofloxacine 500 mg x 2/jour per os + métronidazole 500 mg x 3/jour IV ou per os + doxycycline 100 mg x 2/jour per os",
+          "duree": "21 jours",
+          "remarques": "Le texte du guide indique 14 jours (21 jours si abcès drainés), et le tableau 21 jours pour les IGH compliquées."
+        }
+      ]
+    },
+    {
+      "nom": "Endométrite du post-partum",
+      "categorie": "Gynécologie et IST",
+      "generalites": "Signes dans les semaines suivant l'accouchement : fièvre, douleurs pelviennes, lochies fétides ou leucorrhées ou métrorragies anormales, douleur à la mobilisation utérine.\nÉchographie pelvienne (rétention, collection annexielle). Bilan : NFS, CRP, βHCG (post-abortum), prélèvements génitaux, 2 hémocultures si T° > 38,4 °C ou frissons.\nAntibiothérapie parentérale empirique active sur streptocoque, entérocoque, entérobactéries et anaérobies, adaptée secondairement. Chirurgie si suspicion de rétention trophoblastique ou de collection annexielle.\nFièvre persistante à J5 : rechercher un abcès profond ou une thrombose pelvienne profonde (scanner injecté ou IRM).\nDoxycycline contre-indiquée si grossesse ou allaitement ; clindamycine contre-indiquée si allaitement.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 58-59 du PDF",
+      "situations": [
+        {
+          "titre": "Endométrite non compliquée",
+          "premiereIntention": "Amoxicilline-acide clavulanique : 1 g x 3/jour IV\nRelais per os dès amélioration clinique et biologique.",
+          "alternative": "Allergie à la pénicilline : clindamycine 600 mg x 3-4/jour IV + gentamicine 5 mg/kg/jour IV (arrêt de la gentamicine à 48-72 h si adaptation possible).\nSi absence de documentation : clindamycine + lévofloxacine 500 mg x 2/jour.",
+          "duree": "10 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Endométrite compliquée (abcès tubaire)",
+          "premiereIntention": "Céfotaxime 1 g x 3/jour IV\n+ métronidazole 500 mg x 3/jour\n+ doxycycline 100 mg x 2/jour\nDiscuter l'arrêt de la doxycycline selon les résultats microbiologiques.",
+          "alternative": "Allergie à la pénicilline : lévofloxacine 500 mg x 2/jour + métronidazole 500 mg x 3/jour + doxycycline 100 mg x 2/jour",
+          "duree": "14 jours",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Infection à Helicobacter pylori",
+      "categorie": "Digestif",
+      "generalites": "Schéma décisionnel du guide (arbre de décision) transcrit en texte : sa mise en page est difficile à lire, à relire sur le document source.\nIdéalement : étude de la sensibilité (gastroscopie + biopsies + antibiogramme), puis traitement guidé.\nContrôle de l'éradication : test respiratoire à l'urée marquée au moins 1 mois après l'arrêt des antibiotiques et au moins 15 jours après l'arrêt des IPP.\nPosologies : amoxicilline 1 g matin et soir ; clarithromycine 500 mg matin et soir ; lévofloxacine 500 mg en 1 prise/jour ; métronidazole 500 mg matin et soir ; Pyléra (bismuth + tétracycline + métronidazole) 3 gélules x 4/jour ; IPP matin et soir (lansoprazole 30 mg matin et soir, pendant le repas).",
+      "source": "Guide COMAI V9 (nov. 2018), p. 28 du PDF",
+      "situations": [
+        {
+          "titre": "Traitement guidé : sensible à la clarithromycine",
+          "premiereIntention": "Trithérapie : IPP + amoxicilline + clarithromycine",
+          "alternative": "",
+          "duree": "10 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Traitement guidé : résistant à la clarithromycine",
+          "premiereIntention": "Si sensible à la lévofloxacine : trithérapie IPP + amoxicilline + lévofloxacine.\nSinon : quadrithérapie avec bismuth (IPP + Pyléra).",
+          "alternative": "",
+          "duree": "10 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Traitement probabiliste (sensibilité non étudiée)",
+          "premiereIntention": "Quadrithérapie concomitante : IPP + amoxicilline + clarithromycine + métronidazole\nou quadrithérapie avec bismuth (IPP + Pyléra)",
+          "alternative": "",
+          "duree": "Concomitante : 14 jours ; avec bismuth : 10 jours",
+          "remarques": "Test respiratoire de contrôle. Si échec : gastroscopie + biopsies pour étude de la sensibilité aux antibiotiques."
+        }
+      ]
+    },
+    {
+      "nom": "Appendicite aiguë (antibiothérapie chirurgicale)",
+      "categorie": "Chirurgie viscérale",
+      "generalites": "Tableau « Antibiothérapie curative en chirurgie viscérale » (novembre 2014). Germes : entérobactéries, anaérobies.",
+      "source": "Guide COMAI, tableau chirurgie viscérale (nov. 2014), p. 61-62 du PDF",
+      "situations": [
+        {
+          "titre": "Appendicite simple",
+          "premiereIntention": "Céfoxitine : 2 g",
+          "alternative": "Ofloxacine 200 mg x 2/jour + métronidazole 500 mg x 3/jour",
+          "duree": "Une seule dose",
+          "remarques": ""
+        },
+        {
+          "titre": "Appendicite gangréneuse",
+          "premiereIntention": "Céfoxitine : 2 g x 3/jour",
+          "alternative": "Ofloxacine 200 mg x 2/jour + métronidazole 500 mg x 3/jour",
+          "duree": "24 h",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Péritonites communautaires",
+      "categorie": "Chirurgie viscérale",
+      "generalites": "Germes : entérobactéries, anaérobies (+ entérocoque en cas de choc). Antifongique uniquement si examen direct positif à levure.\nCéfotaxime (CLAFORAN) 1 g x 3 remplace la ceftriaxone, en raison d'une moindre sélection de résistances dans le tube digestif.\nAmikacine (AMIKLIN) 20 mg/kg en 1 fois sur 30 min, 48 h (ou 1 seule dose si insuffisance rénale), à préférer à la gentamicine.",
+      "source": "Guide COMAI, tableau chirurgie viscérale (nov. 2014), p. 61-62 du PDF",
+      "situations": [
+        {
+          "titre": "Péritonite simple",
+          "premiereIntention": "Céfotaxime 1 g x 3/jour + métronidazole 500 mg x 3/jour\nSi examen direct positif à levure seulement : fluconazole 800 mg à J1 puis 400 mg/jour",
+          "alternative": "Amikacine 20 mg/kg + métronidazole 500 mg x 3/jour",
+          "duree": "24 h : plaie pénétrante abdominale avec ouverture du tube digestif opérée dans les 12 h\n48 h : péritonite localisée (dont abcès appendiculaire), ulcère gastrique ou duodénal perforé\n3 à 5 jours : autres (diffuses, chirurgie < 12 h...)",
+          "remarques": ""
+        },
+        {
+          "titre": "Péritonite avec critère de gravité (péritonite stercorale, comorbidité, retard thérapeutique > 12 h)",
+          "premiereIntention": "Céfotaxime 1 g x 3/jour + métronidazole 500 mg x 3/jour\n+ fluconazole 800 mg à J1 puis 400 mg/jour",
+          "alternative": "Amikacine 20 mg/kg + métronidazole 500 mg x 3/jour + ofloxacine (OFLOCET) 200 mg x 2/jour",
+          "duree": "7 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Péritonite avec état de choc",
+          "premiereIntention": "Pipéracilline-tazobactam 4 g x 3/jour + amikacine 20 mg/kg (48 h)\n+ caspofungine (CANCIDAS) 70 mg à J1 puis 50 mg/jour si examen direct positif à levure et/ou origine sus-mésocolique (entérocoque à couvrir)",
+          "alternative": "Amikacine 20 mg/kg + métronidazole 500 mg x 3/jour + ofloxacine 200 mg x 2/jour\n+ caspofungine 70 mg à J1 puis 50 mg/jour (mêmes conditions)",
+          "duree": "7 jours ; caspofungine à réévaluer selon les prélèvements (à 48 h selon l'identification de la levure)",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Péritonites postopératoires",
+      "categorie": "Chirurgie viscérale",
+      "generalites": "Germes : entérobactéries, anaérobies, Pseudomonas, + entérocoque.\nBMR connue : prendre l'avis du référent infectieux.\nAmikacine 20 mg/kg en 1 fois sur 30 min, 48 h (ou 1 seule dose si insuffisance rénale).",
+      "source": "Guide COMAI, tableau chirurgie viscérale (nov. 2014), p. 62 du PDF",
+      "situations": [
+        {
+          "titre": "Péritonite simple (pas de critère de gravité, reprise précoce, pas de BMR connue) ou compliquée (gravité, comorbidité, retard > 12 h)",
+          "premiereIntention": "Pipéracilline-tazobactam (TAZOCILLINE) : 4 g x 3/jour\n+ amikacine 20 mg/kg (48 h)\nSi examen direct positif à levure seulement : caspofungine 70 mg à J1 puis 50 mg/jour",
+          "alternative": "Ciprofloxacine 400 mg x 3/jour + métronidazole 500 mg + amikacine 20 mg/kg (48 h)",
+          "duree": "7 jours",
+          "remarques": "Dans le tableau du guide, l'association à l'amikacine est ambiguë (mise en page) : à confirmer avec le référent."
+        },
+        {
+          "titre": "BMR connue",
+          "premiereIntention": "Prendre l'avis du référent infectieux.",
+          "alternative": "",
+          "duree": "7 jours",
+          "remarques": ""
+        },
+        {
+          "titre": "Avec état de choc",
+          "premiereIntention": "Schéma ci-dessus\n+ caspofungine 70 mg à J1 puis 50 mg/jour si examen direct positif à levure et/ou origine sus-mésocolique",
+          "alternative": "Alternative + caspofungine 70 mg à J1 puis 50 mg/jour",
+          "duree": "Caspofungine réévaluée en fonction des prélèvements",
+          "remarques": ""
+        }
+      ]
+    },
+    {
+      "nom": "Aminosides : utilisation et dosage",
+      "categorie": "Outils",
+      "generalites": "Comment les utiliser\n- Toujours en association.\n- Traitement court, habituellement 2 jours (sauf cas particulier).\n- Toujours en dose unitaire journalière (DUJ), pour améliorer l'activité antimicrobienne tout en diminuant le risque de néphrotoxicité et d'ototoxicité.\n- Gentamicine : à préférer pour les bactéries Gram + (staphylocoques, streptocoques, entérocoques).\n- Amikacine : à préférer pour les bactéries Gram - (P. aeruginosa, entérobactéries).\n\nPourquoi doser\n- Le pic reflète l'efficacité.\n- Le taux résiduel est corrélé au risque de toxicité.\n\nQuand doser\n- Traitement < 3 jours : dosage nécessaire si autres traitements néphrotoxiques, insuffisance rénale et/ou âge > 65 ans, injection de produits iodés, conditions hémodynamiques instables (réanimation).\n- Traitement > 3 jours : dosage systématique.\n\nComment prélever\n- Sur tube sec.\n- Résiduel : immédiatement avant une nouvelle injection.\n- Pic : 30 min à 1 h après une injection IM ou SC, ou 30 min après la fin d'une perfusion de 30 min, au bras opposé.\n\nComment interpréter\n- Résiduel trop élevé : risque de toxicité, espacer les injections.\n- Pic trop bas : manque d'efficacité, augmenter la dose unitaire.\n- Résultats corrects : contrôler 2 fois par semaine pour les traitements longs.\n\nLes taux recommandés figurent dans la fiche « Taux cibles des dosages ».",
+      "source": "Guide COMAI V9 (nov. 2018), p. 7 du PDF"
+    },
+    {
+      "nom": "Glycopeptides : utilisation et dosage",
+      "categorie": "Outils",
+      "generalites": "Comment les utiliser\n- Spectre étroit : bactéries Gram +.\n- Teicoplanine : 5 doses de charge (1 injection toutes les 12 h), puis 1 injection par jour.\n- Vancomycine : en IVSE (plus efficace, mieux tolérée), après une dose de charge.\n- Débuter si possible par la vancomycine ; relais possible par la teicoplanine après avis d'un infectiologue.\n\nComment prélever\n- Sur tube sec.\n- Vancomycine : si < 3 jours de traitement, pas de dosage systématique sauf insuffisance rénale ou conditions hémodynamiques instables ; si > 3 jours, dosage systématique. Après modification de posologie, attendre au moins 24 h avant de redoser.\n- Vancomycine, taux résiduel : en discontinu, juste avant l'injection ; en IVSE, à n'importe quel moment (taux continu).\n- Teicoplanine : taux résiduel à la fin de la dose de charge, avant la 6e injection.\n- En cas de résultat correct : contrôle 1 fois par semaine.\n\nComment interpréter\n- Un taux résiduel trop bas alerte sur un risque d'inefficacité (antibiotiques temps-dépendants) : augmenter la dose journalière.\n\nLes taux recommandés figurent dans la fiche « Taux cibles des dosages ».",
+      "image": "glycopeptides.png",
+      "imagePosition": "bas",
+      "source": "Guide COMAI V9 (nov. 2018), p. 8 du PDF"
+    },
+    {
+      "nom": "Taux cibles des dosages et laboratoires",
+      "categorie": "Outils",
+      "generalites": "Gentamicine (1 fois/24 h)\n- Résiduel (avant la perfusion) : < 0,5 mg/l\n- Pic (30 min après la fin de la perfusion) : 15 à 25 mg/l\n\nAmikacine (1 fois/24 h)\n- Résiduel (avant la perfusion) : < 0,5 mg/l\n- Pic (30 min après la fin de la perfusion) : 40 à 60 mg/l\n\nVancomycine\n- Administration discontinue, résiduel (avant la perfusion) : 15 à 20 mg/l\n- Administration discontinue, pic (30 min après la fin de la perfusion) : 40 à 50 mg/l\n- Perfusion continue, 24 h après la dose de charge : 20 à 30 mg/l\n- Si infection sévère ou germe de sensibilité diminuée : 30 à 40 mg/l\n\nTeicoplanine\n- Résiduel après la 6e dose de charge : 20 à 30 mg/l\n- Si infection sévère ou germe de sensibilité diminuée : 30 à 40 mg/l\n\nModalités pratiques\n- Vancomycine, amikacine, gentamicine : dosées par le laboratoire de biochimie (tél. 7125), 24 h/24, de préférence sur les injections du matin, sur tube sec.\n- Autres antibiotiques (teicoplanine...) : externalisés par le laboratoire de biologie (tél. 7119). Un coursier passe chaque matin vers 9 h vers l'hôpital Saint-Joseph ; les prélèvements apportés après 9 h partent par ambulancier dans la journée.\n- Résultats rendus dans les 24 h dans tous les cas.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 9 du PDF",
+      "situations": []
+    },
+    {
+      "nom": "ECBU : indications et interprétation",
+      "categorie": "Outils",
+      "generalites": "Pré-requis : bandelette urinaire (BU)\n- Chez la femme symptomatique sans immunodépression grave : pour chercher un autre diagnostic si BU négative (valeur prédictive négative > 95 % en l'absence de leucocytes et de nitrites).\n- Chez l'homme : pour conforter le diagnostic si BU positive (valeur prédictive positive > 90 % si leucocytes et/ou nitrites).\n- Cystite aiguë simple : la BU seule suffit pour le diagnostic.\n\nIndications de l'ECBU\n- Cystite aiguë à risque de complications\n- Cystites récidivantes\n- Pyélonéphrite\n- Infections urinaires masculines\n- Dépistage d'une colonisation au cours de la grossesse (à partir du 4e mois)\n- Dépistage avant une procédure urologique programmée\n\nFacteurs de risque de complications\n- Pathologie organique ou fonctionnelle de l'arbre urinaire\n- Immunodépression grave\n- Insuffisance rénale chronique sévère (clairance < 30 ml/min)\n- Âge > 75 ans, ou > 65 ans avec au moins 3 critères de fragilité de Fried\n- Sexe masculin\n- Grossesse\n- Le diabète, même insulinorequérant, n'est plus considéré comme facteur de risque.\n\nECBU de suivi\n- Cystite : si persistance des signes cliniques après 3 jours, ou récidive précoce dans les 2 semaines.\n- Pyélonéphrite : si fièvre persistante après 3 jours.\n\nContrôle après traitement seulement si\n- Infection urinaire pendant la grossesse (ECBU 8 à 10 jours après l'arrêt du traitement).\n- Pyélonéphrite aiguë sur lithiase, pour exclure une évolution vers la chronicité.\n\nSeuils d'interprétation (infection urinaire)\n- Leucocytes ≥ 10⁴/ml.\n- Germes ≥ 10³ UFC/ml pour une cystite à E. coli et S. saprophyticus, et pour tous les germes chez l'homme.\n- Germes ≥ 10⁴ UFC/ml pour Enterococcus, C. urealyticum, P. aeruginosa, S. aureus chez la femme.\n- Bactériurie asymptomatique : ne pas traiter, sauf avant chirurgie urologique programmée et grossesse à partir du 4e mois (seuil ≥ 10⁵ UFC/ml chez la femme enceinte).",
+      "source": "Guide COMAI V9 (nov. 2018), p. 10, 16 et 17 du PDF",
+      "situations": []
+    },
+    {
+      "nom": "Coproculture : indications",
+      "categorie": "Outils",
+      "generalites": "Contexte clinique\n- Diarrhée aiguë (≥ 3 selles molles ou liquides par jour) depuis plus de 24 h et moins de 14 jours.\n- Ne s'applique pas à la recherche de portage digestif asymptomatique.\n- À réaliser dans les premiers jours de la maladie et, si possible, avant toute antibiothérapie.\n- Une seule coproculture est habituellement suffisante. Le contrôle après traitement est inutile.\n\nCoproculture standard\n- Diarrhée chez un patient hospitalisé depuis moins de 72 h.\n- Recherche : Salmonella, Shigella, Campylobacter, Yersinia, E. coli entéropathogène (ECEP) chez les enfants < 2 ans.\n\nRecherche d'autres entéropathogènes (sur demande explicite)\n- Si coproculture standard négative et contexte particulier : voyage récent en pays tropical, épidémie ou TIAC, syndrome cholériforme, diarrhée hémorragique, infection par le VIH, neutropénie.\n- Comprend : E. coli producteurs de Shiga-toxines (STEC), E. coli entérohémorragiques (EHEC), Vibrio spp, Aeromonas spp, Plesiomonas spp.\n\nRecherche de Clostridioides difficile (sur demande explicite)\n- Diarrhée chez un patient hospitalisé depuis plus de 72 h,\n- avec une antibiothérapie en cours ou récente,\n- ou sous chimiothérapie.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 11 du PDF",
+      "situations": []
+    },
+    {
+      "nom": "Hémocultures : recommandations pratiques",
+      "categorie": "Outils",
+      "generalites": "Contexte : suspicion de bactériémie primaire ou secondaire à un foyer infectieux.\n\nRecommandations\n- 2 à 3 paires d'hémocultures bien remplies (10 ml de sang par flacon).\n- Prélèvement en une seule ponction, à partir d'une veine périphérique.\n- Volume total optimal : 40 à 60 ml. Le volume total de sang est le paramètre fondamental d'une hémoculture de qualité.\n- Avant toute antibiothérapie.\n\nCas particuliers\n- Endocardite : 3 paires prélevées en 3 ponctions échelonnées sur 24 h et espacées d'au moins 1 h, avant toute antibiothérapie. Si négatives : 2e série 2 à 3 jours plus tard. Si toujours négatives : chercher une endocardite à cultures négatives (fièvre Q, bartonellose, maladie de Whipple...).\n- Infection sur dispositif intravasculaire (chambre implantable, KTC) : hémocultures appariées avec différentiel de délai de positivité (2 h). 1 paire sur veine périphérique + 1 paire sur le dispositif (prélevée à ≤ 10 min d'intervalle), avec le même volume de sang dans chaque flacon (10 ml). Acheminement sans délai au laboratoire et incubation en même temps.\n- Enfant : volume de sang et nombre de flacons adaptés au poids.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 12 du PDF",
+      "situations": []
+    },
+    {
+      "nom": "Suivi des antibiotiques à usage restreint",
+      "categorie": "Outils",
+      "generalites": "Le suivi des prescriptions d'antibiotiques à usage restreint est effectué quotidiennement par un interne en pharmacie ou un pharmacien, en collaboration avec les bactériologistes et les infectiologues référents.\n\nListe des antibiotiques à usage restreint\n- Aminosides : amikacine, gentamicine, tobramycine.\n- Bêtalactamines à large spectre : céfépime, céfotaxime, ceftazidime, ceftriaxone, ertapénème, imipénème, pipéracilline + tazobactam, pipéracilline, ticarcilline, ticarcilline + acide clavulanique, témocilline.\n- Fluoroquinolones : ofloxacine, ciprofloxacine, lévofloxacine, moxifloxacine.\n- Glycopeptides : teicoplanine, vancomycine.\n- Autres : fosfomycine, acide fusidique, linézolide, rifampicine, tigécycline, daptomycine.\n\nModalités de prescription et de dispensation\n1. La plupart des antibiotiques courants sont en dotation dans les armoires PYXIS, après élaboration de protocoles avec la COMAI.\n2. Les antibiotiques à large spectre sont dispensés directement par la pharmacie, après validation pharmaceutique, pour 3 jours, en vue d'une réévaluation de la prescription. Dans certains cas, l'avis de l'équipe mobile d'infectiologie est requis.\n\nÀ retenir\n- Noter l'indication dans le dossier médical, ainsi que la durée prévue.\n- Réévaluer et tracer à H48 et à J7.",
+      "source": "Guide COMAI V9 (nov. 2018), p. 6 du PDF",
+      "situations": []
+    }
+  ]
+}
