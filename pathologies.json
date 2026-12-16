@@ -1,9 +1,9 @@
 {
-  "version": 2,
+  "version": 3,
   "date": "Test - contenu fictif",
   "pathologies": [
     {
-      "nom": "Exemple A (fictif)",
+      "nom": "Exemple A (Marie, je t'aime)",
       "categorie": "Test",
       "generalites": "Ceci est une fiche de **test** de la mise à jour à distance.\nElle vient du serveur, pas de l'application.",
       "source": "Fichier de test, version 2",
